@@ -1,5 +1,2866 @@
 {
   "level": 2,
   "totalLessons": 10,
-  "lessons": []
+  "lessons": [
+    {
+      "lesson": 1,
+      "title": "Bài 1",
+      "words": [
+        {
+          "id": "hsk2-001",
+          "hanzi": "鱼",
+          "pinyin": "yú",
+          "hanViet": "Ngư",
+          "meaning": "cá",
+          "audio": "/audio/hsk2/hsk2-001-word.mp3",
+          "example": {
+            "zh": "我需要鱼。",
+            "pinyin": "wǒ xū yào yú。",
+            "vi": "Tôi cần cá.",
+            "audio": "/audio/hsk2/hsk2-001-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-002",
+          "hanzi": "高",
+          "pinyin": "gāo",
+          "hanViet": "cao",
+          "meaning": "cao",
+          "audio": "/audio/hsk2/hsk2-002-word.mp3",
+          "example": {
+            "zh": "这座山很高。",
+            "pinyin": "Zhè zuò shān hěn gāo.",
+            "vi": "Ngọn núi này rất cao.",
+            "audio": "/audio/hsk2/hsk2-002-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-003",
+          "hanzi": "颜色",
+          "pinyin": "yán sè",
+          "hanViet": "Nhan Sắc",
+          "meaning": "màu sắc",
+          "audio": "/audio/hsk2/hsk2-003-word.mp3",
+          "example": {
+            "zh": "我们正在谈颜色。",
+            "pinyin": "wǒ men zhèng zài tán yán sè。",
+            "vi": "Chúng tôi đang nói về màu sắc.",
+            "audio": "/audio/hsk2/hsk2-003-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-004",
+          "hanzi": "题",
+          "pinyin": "tí",
+          "hanViet": "Đề",
+          "meaning": "đề bài; đầu đề",
+          "audio": "/audio/hsk2/hsk2-004-word.mp3",
+          "example": {
+            "zh": "离题太远",
+            "pinyin": "lí tí tài yuǎn",
+            "vi": "lạc đề",
+            "audio": "/audio/hsk2/hsk2-004-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-005",
+          "hanzi": "阴",
+          "pinyin": "yīn",
+          "hanViet": "Âm",
+          "meaning": "Âm (>< Dương)",
+          "audio": "/audio/hsk2/hsk2-005-word.mp3",
+          "example": {
+            "zh": "阴气太重对身体不好。",
+            "pinyin": "yīn qì tài zhòng duì shēn tǐ bù hǎo。",
+            "vi": "Âm khí quá nặng không tốt cho sức khỏe。",
+            "audio": "/audio/hsk2/hsk2-005-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-006",
+          "hanzi": "门",
+          "pinyin": "mén",
+          "hanViet": "môn",
+          "meaning": "cửa",
+          "audio": "/audio/hsk2/hsk2-006-word.mp3",
+          "example": {
+            "zh": "请关门。",
+            "pinyin": "Qǐng guān mén.",
+            "vi": "Xin hãy đóng cửa.",
+            "audio": "/audio/hsk2/hsk2-006-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-007",
+          "hanzi": "长",
+          "pinyin": "cháng",
+          "hanViet": "Trường",
+          "meaning": "dài; lâu",
+          "audio": "/audio/hsk2/hsk2-007-word.mp3",
+          "example": {
+            "zh": "她的头发很长。",
+            "pinyin": "tā de tóu fa hěn cháng。",
+            "vi": "Tóc của cô ấy rất dài.",
+            "audio": "/audio/hsk2/hsk2-007-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-008",
+          "hanzi": "错",
+          "pinyin": "cuò",
+          "hanViet": "thác",
+          "meaning": "sai",
+          "audio": "/audio/hsk2/hsk2-008-word.mp3",
+          "example": {
+            "zh": "对不起，我写错了。",
+            "pinyin": "Duìbuqǐ, wǒ xiěcuòle.",
+            "vi": "Xin lỗi, tôi viết sai.",
+            "audio": "/audio/hsk2/hsk2-008-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-009",
+          "hanzi": "送",
+          "pinyin": "sòng",
+          "hanViet": "tống",
+          "meaning": "tặng",
+          "audio": "/audio/hsk2/hsk2-009-word.mp3",
+          "example": {
+            "zh": "他送我去机场。",
+            "pinyin": "Tā sòng wǒ qù jīchǎng.",
+            "vi": "Anh ấy đưa tôi ra sân bay.",
+            "audio": "/audio/hsk2/hsk2-009-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-010",
+          "hanzi": "远",
+          "pinyin": "yuǎn",
+          "hanViet": "viễn",
+          "meaning": "xa",
+          "audio": "/audio/hsk2/hsk2-010-word.mp3",
+          "example": {
+            "zh": "这里很远。",
+            "pinyin": "Zhèlǐ hěn yuǎn.",
+            "vi": "Ở đây rất xa.",
+            "audio": "/audio/hsk2/hsk2-010-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-011",
+          "hanzi": "进",
+          "pinyin": "jìn",
+          "hanViet": "tiến",
+          "meaning": "vào",
+          "audio": "/audio/hsk2/hsk2-011-word.mp3",
+          "example": {
+            "zh": "他走进了房间。",
+            "pinyin": "Tā zǒu jìnle fángjiān.",
+            "vi": "Anh ấy đi vào phòng.",
+            "audio": "/audio/hsk2/hsk2-011-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-012",
+          "hanzi": "近",
+          "pinyin": "jìn",
+          "hanViet": "Cận",
+          "meaning": "gần kề",
+          "audio": "/audio/hsk2/hsk2-012-word.mp3",
+          "example": {
+            "zh": "这个很近。",
+            "pinyin": "zhè ge hěn jìn。",
+            "vi": "Cái này rất gần kề.",
+            "audio": "/audio/hsk2/hsk2-012-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-013",
+          "hanzi": "运动",
+          "pinyin": "yùn dòng",
+          "hanViet": "Vận Động",
+          "meaning": "(danh từ; động từ) vận động (thể thao)",
+          "audio": "/audio/hsk2/hsk2-013-word.mp3",
+          "example": {
+            "zh": "不能整天伏案，要多运动运动。",
+            "pinyin": "bù néng zhěng tiān fú àn，yào duō yùn dòng yùn dòng。",
+            "vi": "Không thể ngồi làm việc cả ngày được, phải vận động nhiều hơn.",
+            "audio": "/audio/hsk2/hsk2-013-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-014",
+          "hanzi": "过",
+          "pinyin": "guò",
+          "hanViet": "Quá",
+          "meaning": "đi qua; qua",
+          "audio": "/audio/hsk2/hsk2-014-word.mp3",
+          "example": {
+            "zh": "我想过。",
+            "pinyin": "wǒ xiǎng guò。",
+            "vi": "Tôi muốn đi qua.",
+            "audio": "/audio/hsk2/hsk2-014-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-015",
+          "hanzi": "身体",
+          "pinyin": "shēn tǐ",
+          "hanViet": "thân thể",
+          "meaning": "cơ thể",
+          "audio": "/audio/hsk2/hsk2-015-word.mp3",
+          "example": {
+            "zh": "身体健康很重要。",
+            "pinyin": "Shēntǐ jiànkāng hěn zhòngyào.",
+            "vi": "Sức khỏe cơ thể rất quan trọng.",
+            "audio": "/audio/hsk2/hsk2-015-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-016",
+          "hanzi": "跳舞",
+          "pinyin": "tiào wǔ",
+          "hanViet": "khiêu vũ",
+          "meaning": "nhảy",
+          "audio": "/audio/hsk2/hsk2-016-word.mp3",
+          "example": {
+            "zh": "她在跳舞。",
+            "pinyin": "Tā zài tiàowǔ.",
+            "vi": "Cô ấy đang nhảy.",
+            "audio": "/audio/hsk2/hsk2-016-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-017",
+          "hanzi": "路",
+          "pinyin": "lù",
+          "hanViet": "lộ",
+          "meaning": "đường",
+          "audio": "/audio/hsk2/hsk2-017-word.mp3",
+          "example": {
+            "zh": "你在哪条路？",
+            "pinyin": "Nǐ zài nǎ tiáo lù?",
+            "vi": "Bạn ở đường nào?",
+            "audio": "/audio/hsk2/hsk2-017-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-018",
+          "hanzi": "跑步",
+          "pinyin": "pǎo bù",
+          "hanViet": "bào bộ",
+          "meaning": "chạy bộ",
+          "audio": "/audio/hsk2/hsk2-018-word.mp3",
+          "example": {
+            "zh": "他在操场上跑步。",
+            "pinyin": "Tā zài cāochǎng shàng pǎobù.",
+            "vi": "Anh ấy chạy bộ trên sân vận động.",
+            "audio": "/audio/hsk2/hsk2-018-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-019",
+          "hanzi": "走",
+          "pinyin": "zǒu",
+          "hanViet": "tẩu",
+          "meaning": "đi",
+          "audio": "/audio/hsk2/hsk2-019-word.mp3",
+          "example": {
+            "zh": "他走了。",
+            "pinyin": "Tā zǒu le.",
+            "vi": "Anh ấy đi rồi.",
+            "audio": "/audio/hsk2/hsk2-019-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-020",
+          "hanzi": "让",
+          "pinyin": "ràng",
+          "hanViet": "Nhượng",
+          "meaning": "nhường",
+          "audio": "/audio/hsk2/hsk2-020-word.mp3",
+          "example": {
+            "zh": "司机给行人让路。",
+            "pinyin": "sī jī gěi xíng rén ràng lù。",
+            "vi": "Tài xế nhường đường cho người đi bộ.",
+            "audio": "/audio/hsk2/hsk2-020-ex.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "lesson": 2,
+      "title": "Bài 2",
+      "words": [
+        {
+          "id": "hsk2-021",
+          "hanzi": "药",
+          "pinyin": "yào",
+          "hanViet": "Dược",
+          "meaning": "dược; thuốc",
+          "audio": "/audio/hsk2/hsk2-021-word.mp3",
+          "example": {
+            "zh": "良药苦口",
+            "pinyin": "liáng yào kǔ kǒu",
+            "vi": "thuốc đắng dã tật",
+            "audio": "/audio/hsk2/hsk2-021-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-022",
+          "hanzi": "考试",
+          "pinyin": "kǎo shì",
+          "hanViet": "khảo thí",
+          "meaning": "thi",
+          "audio": "/audio/hsk2/hsk2-022-word.mp3",
+          "example": {
+            "zh": "明天有考试。",
+            "pinyin": "Míngtiān yǒu kǎoshì.",
+            "vi": "Ngày mai có bài kiểm tra.",
+            "audio": "/audio/hsk2/hsk2-022-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-023",
+          "hanzi": "累",
+          "pinyin": "lèi",
+          "hanViet": "luy",
+          "meaning": "mệt",
+          "audio": "/audio/hsk2/hsk2-023-word.mp3",
+          "example": {
+            "zh": "今天工作很累。",
+            "pinyin": "Jīntiān gōngzuò hěn lèi.",
+            "vi": "Hôm nay làm việc rất mệt.",
+            "audio": "/audio/hsk2/hsk2-023-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-024",
+          "hanzi": "等",
+          "pinyin": "děng",
+          "hanViet": "Đẳng",
+          "meaning": "chờ đợi",
+          "audio": "/audio/hsk2/hsk2-024-word.mp3",
+          "example": {
+            "zh": "我想等。",
+            "pinyin": "wǒ xiǎng děng。",
+            "vi": "Tôi muốn chờ đợi.",
+            "audio": "/audio/hsk2/hsk2-024-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-025",
+          "hanzi": "笑",
+          "pinyin": "xiào",
+          "hanViet": "tiếu",
+          "meaning": "cười",
+          "audio": "/audio/hsk2/hsk2-025-word.mp3",
+          "example": {
+            "zh": "她笑得很好看。",
+            "pinyin": "Tā xiào de hěn hǎokàn.",
+            "vi": "Cô ấy cười rất đẹp.",
+            "audio": "/audio/hsk2/hsk2-025-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-026",
+          "hanzi": "离",
+          "pinyin": "lí",
+          "hanViet": "Ly",
+          "meaning": "rời xa",
+          "audio": "/audio/hsk2/hsk2-026-word.mp3",
+          "example": {
+            "zh": "他离开了家。",
+            "pinyin": "tā lí kāi le jiā。",
+            "vi": "Anh ấy rời khỏi nhà.",
+            "audio": "/audio/hsk2/hsk2-026-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-027",
+          "hanzi": "票",
+          "pinyin": "piào",
+          "hanViet": "phiếu",
+          "meaning": "vé",
+          "audio": "/audio/hsk2/hsk2-027-word.mp3",
+          "example": {
+            "zh": "车票呢？",
+            "pinyin": "Chēpiào ne?",
+            "vi": "Vé xe đâu?",
+            "audio": "/audio/hsk2/hsk2-027-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-028",
+          "hanzi": "着",
+          "pinyin": "zhe",
+          "hanViet": "trước",
+          "meaning": "đang",
+          "audio": "/audio/hsk2/hsk2-028-word.mp3",
+          "example": {
+            "zh": "她笑着说话。",
+            "pinyin": "Tā xiàozhe shuōhuà.",
+            "vi": "Cô ấy cười nói.",
+            "audio": "/audio/hsk2/hsk2-028-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-029",
+          "hanzi": "眼睛",
+          "pinyin": "yǎn jing",
+          "hanViet": "Nhãn Tinh",
+          "meaning": "mắt",
+          "audio": "/audio/hsk2/hsk2-029-word.mp3",
+          "example": {
+            "zh": "这里有眼睛。",
+            "pinyin": "zhè lǐ yǒu yǎn jing。",
+            "vi": "Ở đây có mắt.",
+            "audio": "/audio/hsk2/hsk2-029-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-030",
+          "hanzi": "生日",
+          "pinyin": "shēng rì",
+          "hanViet": "sinh nhật",
+          "meaning": "sinh nhật",
+          "audio": "/audio/hsk2/hsk2-030-word.mp3",
+          "example": {
+            "zh": "祝你生日快乐！",
+            "pinyin": "Zhù nǐ shēngrì kuàilè!",
+            "vi": "Chúc mừng sinh nhật bạn!",
+            "audio": "/audio/hsk2/hsk2-030-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-031",
+          "hanzi": "游泳",
+          "pinyin": "yóu yǒng",
+          "hanViet": "du vịnh",
+          "meaning": "bơi",
+          "audio": "/audio/hsk2/hsk2-031-word.mp3",
+          "example": {
+            "zh": "他每天游泳。",
+            "pinyin": "Tā měitiān yóuyǒng.",
+            "vi": "Anh ấy bơi mỗi ngày.",
+            "audio": "/audio/hsk2/hsk2-031-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-032",
+          "hanzi": "洗",
+          "pinyin": "xǐ",
+          "hanViet": "tẩy",
+          "meaning": "rửa",
+          "audio": "/audio/hsk2/hsk2-032-word.mp3",
+          "example": {
+            "zh": "洗衣服。",
+            "pinyin": "Xǐ yīfu.",
+            "vi": "Giặt quần áo.",
+            "audio": "/audio/hsk2/hsk2-032-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-033",
+          "hanzi": "比",
+          "pinyin": "bǐ",
+          "hanViet": "tỷ",
+          "meaning": "so sánh",
+          "audio": "/audio/hsk2/hsk2-033-word.mp3",
+          "example": {
+            "zh": "今天比昨天冷。",
+            "pinyin": "Jīntiān bǐ zuótiān lěng.",
+            "vi": "Hôm nay lạnh hơn hôm qua.",
+            "audio": "/audio/hsk2/hsk2-033-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-034",
+          "hanzi": "每",
+          "pinyin": "měi",
+          "hanViet": "mỗi",
+          "meaning": "mỗi",
+          "audio": "/audio/hsk2/hsk2-034-word.mp3",
+          "example": {
+            "zh": "每天早上跑步。",
+            "pinyin": "Měitiān zǎoshang pǎobù.",
+            "vi": "Mỗi sáng đều chạy bộ.",
+            "audio": "/audio/hsk2/hsk2-034-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-035",
+          "hanzi": "次",
+          "pinyin": "cì",
+          "hanViet": "thứ",
+          "meaning": "lần",
+          "audio": "/audio/hsk2/hsk2-035-word.mp3",
+          "example": {
+            "zh": "下次我们一起吃饭。",
+            "pinyin": "Xià cì wǒmen yīqǐ chīfàn.",
+            "vi": "Lần sau chúng ta cùng ăn cơm.",
+            "audio": "/audio/hsk2/hsk2-035-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-036",
+          "hanzi": "机场",
+          "pinyin": "jī chǎng",
+          "hanViet": "cơ trường",
+          "meaning": "sân bay",
+          "audio": "/audio/hsk2/hsk2-036-word.mp3",
+          "example": {
+            "zh": "我去机场接人。",
+            "pinyin": "Wǒ qù jīchǎng jiē rén.",
+            "vi": "Tôi ra sân bay đón người.",
+            "audio": "/audio/hsk2/hsk2-036-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-037",
+          "hanzi": "最",
+          "pinyin": "zuì",
+          "hanViet": "tối",
+          "meaning": "nhất",
+          "audio": "/audio/hsk2/hsk2-037-word.mp3",
+          "example": {
+            "zh": "最好。",
+            "pinyin": "Zuì hǎo.",
+            "vi": "Tốt nhất.",
+            "audio": "/audio/hsk2/hsk2-037-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-038",
+          "hanzi": "晴",
+          "pinyin": "qíng",
+          "hanViet": "Tình",
+          "meaning": "(trời) trong; quang",
+          "audio": "/audio/hsk2/hsk2-038-word.mp3",
+          "example": {
+            "zh": "这个很晴。",
+            "pinyin": "zhè ge hěn qíng。",
+            "vi": "Cái này rất trong.",
+            "audio": "/audio/hsk2/hsk2-038-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-039",
+          "hanzi": "旅游",
+          "pinyin": "lǚ yóu",
+          "hanViet": "Lữ Du",
+          "meaning": "du ngoạn; du lịch",
+          "audio": "/audio/hsk2/hsk2-039-word.mp3",
+          "example": {
+            "zh": "他们喜欢出国旅游。",
+            "pinyin": "tā men xǐ huan chū guó lǚ yóu。",
+            "vi": "Họ thích đi du lịch nước ngoài.",
+            "audio": "/audio/hsk2/hsk2-039-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-040",
+          "hanzi": "旁边",
+          "pinyin": "páng biān",
+          "hanViet": "bàng biên",
+          "meaning": "bên cạnh",
+          "audio": "/audio/hsk2/hsk2-040-word.mp3",
+          "example": {
+            "zh": "他坐在我旁边。",
+            "pinyin": "Tā zuò zài wǒ pángbiān.",
+            "vi": "Anh ấy ngồi bên cạnh tôi.",
+            "audio": "/audio/hsk2/hsk2-040-ex.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "lesson": 3,
+      "title": "Bài 3",
+      "words": [
+        {
+          "id": "hsk2-041",
+          "hanzi": "教室",
+          "pinyin": "jiào shì",
+          "hanViet": "Giáo Thất",
+          "meaning": "phòng học",
+          "audio": "/audio/hsk2/hsk2-041-word.mp3",
+          "example": {
+            "zh": "我去教室。",
+            "pinyin": "wǒ qù jiào shì。",
+            "vi": "Tôi đi đến phòng học.",
+            "audio": "/audio/hsk2/hsk2-041-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-042",
+          "hanzi": "手表",
+          "pinyin": "shǒu biǎo",
+          "hanViet": "Thủ Biểu",
+          "meaning": "đồng hồ đeo tay",
+          "audio": "/audio/hsk2/hsk2-042-word.mp3",
+          "example": {
+            "zh": "这里有手表。",
+            "pinyin": "zhè lǐ yǒu shǒu biǎo。",
+            "vi": "Ở đây có đồng hồ đeo tay.",
+            "audio": "/audio/hsk2/hsk2-042-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-043",
+          "hanzi": "所以",
+          "pinyin": "suǒ yǐ",
+          "hanViet": "Sở Dĩ",
+          "meaning": "vì vậy; thế nên",
+          "audio": "/audio/hsk2/hsk2-043-word.mp3",
+          "example": {
+            "zh": "我正在学习“所以”这个词。",
+            "pinyin": "wǒ zhèng zài xué xí“suǒ yǐ”zhè ge cí。",
+            "vi": "Tôi đang học từ “所以”.",
+            "audio": "/audio/hsk2/hsk2-043-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-044",
+          "hanzi": "懂",
+          "pinyin": "dǒng",
+          "hanViet": "Đổng",
+          "meaning": "hiểu",
+          "audio": "/audio/hsk2/hsk2-044-word.mp3",
+          "example": {
+            "zh": "我想懂。",
+            "pinyin": "wǒ xiǎng dǒng。",
+            "vi": "Tôi muốn hiểu.",
+            "audio": "/audio/hsk2/hsk2-044-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-045",
+          "hanzi": "慢",
+          "pinyin": "màn",
+          "hanViet": "mạn",
+          "meaning": "chậm",
+          "audio": "/audio/hsk2/hsk2-045-word.mp3",
+          "example": {
+            "zh": "慢一点说。",
+            "pinyin": "Màn yīdiǎn shuō.",
+            "vi": "Nói chậm một chút.",
+            "audio": "/audio/hsk2/hsk2-045-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-046",
+          "hanzi": "意思",
+          "pinyin": "yì si",
+          "hanViet": "Ý Tư",
+          "meaning": "ý tứ; ý kiến",
+          "audio": "/audio/hsk2/hsk2-046-word.mp3",
+          "example": {
+            "zh": "这里有意思。",
+            "pinyin": "zhè lǐ yǒu yì si。",
+            "vi": "Ở đây có ý tứ.",
+            "audio": "/audio/hsk2/hsk2-046-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-047",
+          "hanzi": "快乐",
+          "pinyin": "kuài lè",
+          "hanViet": "Khoái Lạc",
+          "meaning": "vui vẻ; sung sướng",
+          "audio": "/audio/hsk2/hsk2-047-word.mp3",
+          "example": {
+            "zh": "我很快乐。",
+            "pinyin": "wǒ hěn kuài lè。",
+            "vi": "Tôi rất vui vẻ.",
+            "audio": "/audio/hsk2/hsk2-047-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-048",
+          "hanzi": "快",
+          "pinyin": "kuài",
+          "hanViet": "khoái",
+          "meaning": "nhanh",
+          "audio": "/audio/hsk2/hsk2-048-word.mp3",
+          "example": {
+            "zh": "快一点！",
+            "pinyin": "Kuài yīdiǎn!",
+            "vi": "Nhanh lên một chút!",
+            "audio": "/audio/hsk2/hsk2-048-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-049",
+          "hanzi": "得",
+          "pinyin": "de",
+          "hanViet": "Đắc",
+          "meaning": "động từ / trạng từ + 得 + tính từ",
+          "audio": "/audio/hsk2/hsk2-049-word.mp3",
+          "example": {
+            "zh": "她疼得哭了。",
+            "pinyin": "tā téng de kū le。",
+            "vi": "Cô ấy đau đến khóc rồi.",
+            "audio": "/audio/hsk2/hsk2-049-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-050",
+          "hanzi": "开始",
+          "pinyin": "kāi shǐ",
+          "hanViet": "khai thủy",
+          "meaning": "bắt đầu",
+          "audio": "/audio/hsk2/hsk2-050-word.mp3",
+          "example": {
+            "zh": "电影开始了。",
+            "pinyin": "Diànyǐng kāishǐ le.",
+            "vi": "Phim bắt đầu rồi.",
+            "audio": "/audio/hsk2/hsk2-050-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-051",
+          "hanzi": "希望",
+          "pinyin": "xī wàng",
+          "hanViet": "hy vọng",
+          "meaning": "hy vọng",
+          "audio": "/audio/hsk2/hsk2-051-word.mp3",
+          "example": {
+            "zh": "希望明天是个好天气。",
+            "pinyin": "Xīwàng míngtiān shì gè hǎo tiānqì.",
+            "vi": "Hy vọng ngày mai thời tiết đẹp.",
+            "audio": "/audio/hsk2/hsk2-051-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-052",
+          "hanzi": "已经",
+          "pinyin": "yǐ jīng",
+          "hanViet": "Dĩ Kinh",
+          "meaning": "đã",
+          "audio": "/audio/hsk2/hsk2-052-word.mp3",
+          "example": {
+            "zh": "我正在学习“已经”这个词。",
+            "pinyin": "wǒ zhèng zài xué xí“yǐ jīng”zhè ge cí。",
+            "vi": "Tôi đang học từ “已经”.",
+            "audio": "/audio/hsk2/hsk2-052-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-053",
+          "hanzi": "就",
+          "pinyin": "jiù",
+          "hanViet": "tựu",
+          "meaning": "thì",
+          "audio": "/audio/hsk2/hsk2-053-word.mp3",
+          "example": {
+            "zh": "我吃完就走。",
+            "pinyin": "Wǒ chī wán jiù zǒu.",
+            "vi": "Tôi ăn xong thì đi.",
+            "audio": "/audio/hsk2/hsk2-053-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-054",
+          "hanzi": "完",
+          "pinyin": "wán",
+          "hanViet": "Hoàn",
+          "meaning": "xong",
+          "audio": "/audio/hsk2/hsk2-054-word.mp3",
+          "example": {
+            "zh": "我想完。",
+            "pinyin": "wǒ xiǎng wán。",
+            "vi": "Tôi muốn xong.",
+            "audio": "/audio/hsk2/hsk2-054-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-055",
+          "hanzi": "姓",
+          "pinyin": "xìng",
+          "hanViet": "Tính",
+          "meaning": "họ",
+          "audio": "/audio/hsk2/hsk2-055-word.mp3",
+          "example": {
+            "zh": "这里有姓。",
+            "pinyin": "zhè lǐ yǒu xìng。",
+            "vi": "Ở đây có họ.",
+            "audio": "/audio/hsk2/hsk2-055-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-056",
+          "hanzi": "妻子",
+          "pinyin": "qī zi",
+          "hanViet": "thê tử",
+          "meaning": "vợ",
+          "audio": "/audio/hsk2/hsk2-056-word.mp3",
+          "example": {
+            "zh": "他和妻子一起吃饭。",
+            "pinyin": "Tā hé qīzi yīqǐ chīfàn.",
+            "vi": "Anh ấy và vợ ăn cơm cùng nhau.",
+            "audio": "/audio/hsk2/hsk2-056-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-057",
+          "hanzi": "因为",
+          "pinyin": "yīn wèi",
+          "hanViet": "Nhân Vị",
+          "meaning": "bởi vì; do",
+          "audio": "/audio/hsk2/hsk2-057-word.mp3",
+          "example": {
+            "zh": "因为下雨，所以我没去。",
+            "pinyin": "yīn wèi xià yǔ，suǒ yǐ wǒ méi qù。",
+            "vi": "Vì trời mưa nên tôi không đi.",
+            "audio": "/audio/hsk2/hsk2-057-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-058",
+          "hanzi": "咖啡",
+          "pinyin": "kā fēi",
+          "hanViet": "cà phê",
+          "meaning": "cà phê",
+          "audio": "/audio/hsk2/hsk2-058-word.mp3",
+          "example": {
+            "zh": "这杯咖啡很香。",
+            "pinyin": "Zhè bēi kāfēi hěn xiāng.",
+            "vi": "Cốc cà phê này rất thơm.",
+            "audio": "/audio/hsk2/hsk2-058-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-059",
+          "hanzi": "可能",
+          "pinyin": "kě néng",
+          "hanViet": "Khả Năng",
+          "meaning": "có thể; có lẽ; có vẻ",
+          "audio": "/audio/hsk2/hsk2-059-word.mp3",
+          "example": {
+            "zh": "明天可能下雨。",
+            "pinyin": "míng tiān kě néng xià yǔ。",
+            "vi": "Ngày mai có thể có mưa.",
+            "audio": "/audio/hsk2/hsk2-059-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-060",
+          "hanzi": "别",
+          "pinyin": "bié",
+          "hanViet": "biệt",
+          "meaning": "đừng",
+          "audio": "/audio/hsk2/hsk2-060-word.mp3",
+          "example": {
+            "zh": "别客气。",
+            "pinyin": "Bié kèqi.",
+            "vi": "Đừng khách sáo.",
+            "audio": "/audio/hsk2/hsk2-060-ex.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "lesson": 4,
+      "title": "Bài 4",
+      "words": [
+        {
+          "id": "hsk2-061",
+          "hanzi": "出",
+          "pinyin": "chū",
+          "hanViet": "xuất",
+          "meaning": "ra",
+          "audio": "/audio/hsk2/hsk2-061-word.mp3",
+          "example": {
+            "zh": "他出门了。",
+            "pinyin": "Tā chūmén le.",
+            "vi": "Anh ấy đã ra ngoài.",
+            "audio": "/audio/hsk2/hsk2-061-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-062",
+          "hanzi": "准备",
+          "pinyin": "zhǔn bèi",
+          "hanViet": "chuẩn bị",
+          "meaning": "chuẩn bị",
+          "audio": "/audio/hsk2/hsk2-062-word.mp3",
+          "example": {
+            "zh": "你准备好了吗？",
+            "pinyin": "Nǐ zhǔnbèi hǎo le ma?",
+            "vi": "Bạn chuẩn bị xong chưa?",
+            "audio": "/audio/hsk2/hsk2-062-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-063",
+          "hanzi": "但是",
+          "pinyin": "dàn shì",
+          "hanViet": "Đãn Thị",
+          "meaning": "nhưng mà",
+          "audio": "/audio/hsk2/hsk2-063-word.mp3",
+          "example": {
+            "zh": "他很忙，但是很高兴。",
+            "pinyin": "tā hěn máng，dàn shì hěn gāo xìng。",
+            "vi": "Anh ấy rất bận nhưng rất vui.",
+            "audio": "/audio/hsk2/hsk2-063-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-064",
+          "hanzi": "从",
+          "pinyin": "cóng",
+          "hanViet": "tòng",
+          "meaning": "từ",
+          "audio": "/audio/hsk2/hsk2-064-word.mp3",
+          "example": {
+            "zh": "我从北京来。",
+            "pinyin": "Wǒ cóng Běijīng lái.",
+            "vi": "Tôi đến từ Bắc Kinh.",
+            "audio": "/audio/hsk2/hsk2-064-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-065",
+          "hanzi": "介绍",
+          "pinyin": "jiè shào",
+          "hanViet": "giới thiệu",
+          "meaning": "giới thiệu",
+          "audio": "/audio/hsk2/hsk2-065-word.mp3",
+          "example": {
+            "zh": "他给我介绍了一个朋友。",
+            "pinyin": "Tā gěi wǒ jièshàole yī gè péngyou.",
+            "vi": "Anh ấy giới thiệu cho tôi một người bạn.",
+            "audio": "/audio/hsk2/hsk2-065-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-066",
+          "hanzi": "事情",
+          "pinyin": "shì qing",
+          "hanViet": "Sự Tình",
+          "meaning": "sự tình; sự việc",
+          "audio": "/audio/hsk2/hsk2-066-word.mp3",
+          "example": {
+            "zh": "这件事情已经解决了。",
+            "pinyin": "zhè jiàn shì qing yǐ jīng jiě jué le。",
+            "vi": "Sự việc này đã được giải quyết.",
+            "audio": "/audio/hsk2/hsk2-066-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-067",
+          "hanzi": "为什么",
+          "pinyin": "wèi shén me",
+          "hanViet": "Vị Thậm Ma",
+          "meaning": "vì sao",
+          "audio": "/audio/hsk2/hsk2-067-word.mp3",
+          "example": {
+            "zh": "我正在学习“为什么”这个词。",
+            "pinyin": "wǒ zhèng zài xué xí“wèi shén me”zhè ge cí。",
+            "vi": "Tôi đang học từ “为什么”.",
+            "audio": "/audio/hsk2/hsk2-067-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-068",
+          "hanzi": "丈夫",
+          "pinyin": "zhàng fu",
+          "hanViet": "trượng phu",
+          "meaning": "chồng",
+          "audio": "/audio/hsk2/hsk2-068-word.mp3",
+          "example": {
+            "zh": "她丈夫是医生。",
+            "pinyin": "Tā zhàngfu shì yīshēng.",
+            "vi": "Chồng cô ấy là bác sĩ.",
+            "audio": "/audio/hsk2/hsk2-068-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-069",
+          "hanzi": "一起",
+          "pinyin": "yì qǐ",
+          "hanViet": "nhất khởi",
+          "meaning": "cùng nhau",
+          "audio": "/audio/hsk2/hsk2-069-word.mp3",
+          "example": {
+            "zh": "一起吃饭。",
+            "pinyin": "Yīqǐ chīfàn.",
+            "vi": "Cùng ăn cơm.",
+            "audio": "/audio/hsk2/hsk2-069-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-070",
+          "hanzi": "位",
+          "pinyin": "wèi",
+          "hanViet": "Vị",
+          "meaning": "vị (chỉ người)",
+          "audio": "/audio/hsk2/hsk2-070-word.mp3",
+          "example": {
+            "zh": "一位客人",
+            "pinyin": "yī wèi kè rén",
+            "vi": "một vị khách",
+            "audio": "/audio/hsk2/hsk2-070-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-071",
+          "hanzi": "万",
+          "pinyin": "wàn",
+          "hanViet": "Vạn",
+          "meaning": "vạn (= 10 nghìn)",
+          "audio": "/audio/hsk2/hsk2-071-word.mp3",
+          "example": {
+            "zh": "我正在学习“万”这个词。",
+            "pinyin": "wǒ zhèng zài xué xí“wàn”zhè ge cí。",
+            "vi": "Tôi đang học từ “万”.",
+            "audio": "/audio/hsk2/hsk2-071-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-072",
+          "hanzi": "舒服",
+          "pinyin": "shū fu",
+          "hanViet": "Thư Phục",
+          "meaning": "thoải mái",
+          "audio": "/audio/hsk2/hsk2-072-word.mp3",
+          "example": {
+            "zh": "我很舒服。",
+            "pinyin": "wǒ hěn shū fu。",
+            "vi": "Tôi rất thoải mái.",
+            "audio": "/audio/hsk2/hsk2-072-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-073",
+          "hanzi": "篮球",
+          "pinyin": "lán qiú",
+          "hanViet": "Lam Cầu",
+          "meaning": "bóng rổ",
+          "audio": "/audio/hsk2/hsk2-073-word.mp3",
+          "example": {
+            "zh": "这里有篮球。",
+            "pinyin": "zhè lǐ yǒu lán qiú。",
+            "vi": "Ở đây có bóng rổ.",
+            "audio": "/audio/hsk2/hsk2-073-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-074",
+          "hanzi": "往",
+          "pinyin": "wǎng",
+          "hanViet": "Vãng",
+          "meaning": "(hướng) tới; đến",
+          "audio": "/audio/hsk2/hsk2-074-word.mp3",
+          "example": {
+            "zh": "她写的字从左往右斜。",
+            "pinyin": "tā xiě de zì cóng zuǒ wǎng yòu xié。",
+            "vi": "Cô ấy viết xiên từ trái sang phải.",
+            "audio": "/audio/hsk2/hsk2-074-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-075",
+          "hanzi": "地铁",
+          "pinyin": "dì tiě",
+          "hanViet": "Địa Thiết",
+          "meaning": "tàu điện ngầm",
+          "audio": "/audio/hsk2/hsk2-075-word.mp3",
+          "example": {
+            "zh": "地铁站离公司很近。",
+            "pinyin": "dì tiě zhàn lí gōng sī hěn jìn。",
+            "vi": "Ga tàu điện ngầm ở rất gần công ty.",
+            "audio": "/audio/hsk2/hsk2-075-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-076",
+          "hanzi": "条",
+          "pinyin": "tiáo",
+          "hanViet": "Điều",
+          "meaning": "(danh từ đơn vị) sợi; cái; con (vật thuôn dài)",
+          "audio": "/audio/hsk2/hsk2-076-word.mp3",
+          "example": {
+            "zh": "这是一条很宽的大街。",
+            "pinyin": "zhè shì yī tiáo hěn kuān de dà jiē。",
+            "vi": "Đây là một con phố rất rộng.",
+            "audio": "/audio/hsk2/hsk2-076-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-077",
+          "hanzi": "自己",
+          "pinyin": "zì jǐ",
+          "hanViet": "Tự Kỷ",
+          "meaning": "bản thân",
+          "audio": "/audio/hsk2/hsk2-077-word.mp3",
+          "example": {
+            "zh": "我自己来。",
+            "pinyin": "wǒ zì jǐ lái。",
+            "vi": "Tôi tự làm.",
+            "audio": "/audio/hsk2/hsk2-077-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-078",
+          "hanzi": "画",
+          "pinyin": "huà",
+          "hanViet": "Hoạ",
+          "meaning": "vẽ",
+          "audio": "/audio/hsk2/hsk2-078-word.mp3",
+          "example": {
+            "zh": "她喜欢画风景。",
+            "pinyin": "tā xǐ huan huà fēng jǐng。",
+            "vi": "Cô ấy thích vẽ phong cảnh.",
+            "audio": "/audio/hsk2/hsk2-078-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-079",
+          "hanzi": "疼",
+          "pinyin": "téng",
+          "hanViet": "Đông",
+          "meaning": "đau",
+          "audio": "/audio/hsk2/hsk2-079-word.mp3",
+          "example": {
+            "zh": "这个很疼。",
+            "pinyin": "zhè ge hěn téng。",
+            "vi": "Cái này rất đau.",
+            "audio": "/audio/hsk2/hsk2-079-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-080",
+          "hanzi": "这么",
+          "pinyin": "zhè me",
+          "hanViet": "Giá Ma",
+          "meaning": "thế này",
+          "audio": "/audio/hsk2/hsk2-080-word.mp3",
+          "example": {
+            "zh": "我正在学习“这么”这个词。",
+            "pinyin": "wǒ zhèng zài xué xí“zhè me”zhè ge cí。",
+            "vi": "Tôi đang học từ “这么”.",
+            "audio": "/audio/hsk2/hsk2-080-ex.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "lesson": 5,
+      "title": "Bài 5",
+      "words": [
+        {
+          "id": "hsk2-081",
+          "hanzi": "虽然",
+          "pinyin": "suī rán",
+          "hanViet": "Tuy Nhiên",
+          "meaning": "tuy rằng; mặc dù",
+          "audio": "/audio/hsk2/hsk2-081-word.mp3",
+          "example": {
+            "zh": "他学问功底深厚，虽然还很年轻。",
+            "pinyin": "tā xué wèn gōng dǐ shēn hòu，suī rán hái hěn nián qīng。",
+            "vi": "Anh ấy có trình độ học vấn sâu rộng mặc dù còn rất trẻ.",
+            "audio": "/audio/hsk2/hsk2-081-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-082",
+          "hanzi": "过去",
+          "pinyin": "guò qù",
+          "hanViet": "Quá Khứ",
+          "meaning": "(thời gian) trôi qua",
+          "audio": "/audio/hsk2/hsk2-082-word.mp3",
+          "example": {
+            "zh": "我想过去。",
+            "pinyin": "wǒ xiǎng guò qù。",
+            "vi": "Tôi muốn trôi qua.",
+            "audio": "/audio/hsk2/hsk2-082-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-083",
+          "hanzi": "经常",
+          "pinyin": "jīng cháng",
+          "hanViet": "Kinh Thường",
+          "meaning": "thường xuyên; luôn luôn",
+          "audio": "/audio/hsk2/hsk2-083-word.mp3",
+          "example": {
+            "zh": "我经常去图书馆。",
+            "pinyin": "wǒ jīng cháng qù tú shū guǎn。",
+            "vi": "Tôi thường xuyên đến thư viện.",
+            "audio": "/audio/hsk2/hsk2-083-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-084",
+          "hanzi": "个子",
+          "pinyin": "gè zi",
+          "hanViet": "Cá Tử",
+          "meaning": "vóc người; khổ người",
+          "audio": "/audio/hsk2/hsk2-084-word.mp3",
+          "example": {
+            "zh": "他是我的个子。",
+            "pinyin": "tā shì wǒ de gè zi。",
+            "vi": "Anh ấy là vóc người của tôi.",
+            "audio": "/audio/hsk2/hsk2-084-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-085",
+          "hanzi": "鸟",
+          "pinyin": "niǎo",
+          "hanViet": "Điểu",
+          "meaning": "con chim",
+          "audio": "/audio/hsk2/hsk2-085-word.mp3",
+          "example": {
+            "zh": "我需要鸟。",
+            "pinyin": "wǒ xū yào niǎo。",
+            "vi": "Tôi cần con chim.",
+            "audio": "/audio/hsk2/hsk2-085-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-086",
+          "hanzi": "白色",
+          "pinyin": "bái sè",
+          "hanViet": "Bạch Sắc",
+          "meaning": "màu trắng",
+          "audio": "/audio/hsk2/hsk2-086-word.mp3",
+          "example": {
+            "zh": "这里有白色。",
+            "pinyin": "zhè lǐ yǒu bái sè。",
+            "vi": "Ở đây có màu trắng.",
+            "audio": "/audio/hsk2/hsk2-086-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-087",
+          "hanzi": "不错",
+          "pinyin": "bú cuò",
+          "hanViet": "Bất Thác",
+          "meaning": "tốt; không tồi; chính xác; không sai",
+          "audio": "/audio/hsk2/hsk2-087-word.mp3",
+          "example": {
+            "zh": "这个很不错。",
+            "pinyin": "zhè ge hěn bú cuò。",
+            "vi": "Cái này rất tốt.",
+            "audio": "/audio/hsk2/hsk2-087-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-088",
+          "hanzi": "不好意思",
+          "pinyin": "bù hǎo yì si",
+          "hanViet": "Bất Hảo Ý Tư",
+          "meaning": "ngại ngùng; xấu hổ; xin lỗi; thật ngại",
+          "audio": "/audio/hsk2/hsk2-088-word.mp3",
+          "example": {
+            "zh": "我很不好意思。",
+            "pinyin": "wǒ hěn bù hǎo yì si。",
+            "vi": "Tôi rất thật ngại quá.",
+            "audio": "/audio/hsk2/hsk2-088-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-089",
+          "hanzi": "笔",
+          "pinyin": "bǐ",
+          "hanViet": "Bút",
+          "meaning": "bút",
+          "audio": "/audio/hsk2/hsk2-089-word.mp3",
+          "example": {
+            "zh": "钢笔",
+            "pinyin": "gāng bǐ",
+            "vi": "bút máy",
+            "audio": "/audio/hsk2/hsk2-089-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-090",
+          "hanzi": "但",
+          "pinyin": "dàn",
+          "hanViet": "Đãn",
+          "meaning": "nhưng; nhưng mà",
+          "audio": "/audio/hsk2/hsk2-090-word.mp3",
+          "example": {
+            "zh": "我正在学习“但”这个词。",
+            "pinyin": "wǒ zhèng zài xué xí“dàn”zhè ge cí。",
+            "vi": "Tôi đang học từ “但”.",
+            "audio": "/audio/hsk2/hsk2-090-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-091",
+          "hanzi": "出国",
+          "pinyin": "chū guó",
+          "hanViet": "Xuất Quốc",
+          "meaning": "ra nước ngoài",
+          "audio": "/audio/hsk2/hsk2-091-word.mp3",
+          "example": {
+            "zh": "我想出国。",
+            "pinyin": "wǒ xiǎng chū guó。",
+            "vi": "Tôi muốn ra nước ngoài.",
+            "audio": "/audio/hsk2/hsk2-091-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-092",
+          "hanzi": "出门",
+          "pinyin": "chū mén",
+          "hanViet": "Xuất Môn",
+          "meaning": "ra ngoài",
+          "audio": "/audio/hsk2/hsk2-092-word.mp3",
+          "example": {
+            "zh": "我想出门。",
+            "pinyin": "wǒ xiǎng chū mén。",
+            "vi": "Tôi muốn ra ngoài.",
+            "audio": "/audio/hsk2/hsk2-092-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-093",
+          "hanzi": "词",
+          "pinyin": "cí",
+          "hanViet": "Từ",
+          "meaning": "từ",
+          "audio": "/audio/hsk2/hsk2-093-word.mp3",
+          "example": {
+            "zh": "这里有词。",
+            "pinyin": "zhè lǐ yǒu cí。",
+            "vi": "Ở đây có từ.",
+            "audio": "/audio/hsk2/hsk2-093-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-094",
+          "hanzi": "从小",
+          "pinyin": "cóng xiǎo",
+          "hanViet": "Tòng Tiểu",
+          "meaning": "từ nhỏ",
+          "audio": "/audio/hsk2/hsk2-094-word.mp3",
+          "example": {
+            "zh": "我正在学习“从小”这个词。",
+            "pinyin": "wǒ zhèng zài xué xí“cóng xiǎo”zhè ge cí。",
+            "vi": "Tôi đang học từ “从小”.",
+            "audio": "/audio/hsk2/hsk2-094-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-095",
+          "hanzi": "高中",
+          "pinyin": "gāo zhōng",
+          "hanViet": "Cao Trung",
+          "meaning": "trung học phổ thông",
+          "audio": "/audio/hsk2/hsk2-095-word.mp3",
+          "example": {
+            "zh": "我认识这位高中。",
+            "pinyin": "wǒ rèn shi zhè wèi gāo zhōng。",
+            "vi": "Tôi biết trung học phổ thông này.",
+            "audio": "/audio/hsk2/hsk2-095-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-096",
+          "hanzi": "公交车",
+          "pinyin": "gōng jiāo chē",
+          "hanViet": "Công Giao Xa",
+          "meaning": "xe buýt",
+          "audio": "/audio/hsk2/hsk2-096-word.mp3",
+          "example": {
+            "zh": "这里有公交车。",
+            "pinyin": "zhè lǐ yǒu gōng jiāo chē。",
+            "vi": "Ở đây có xe buýt.",
+            "audio": "/audio/hsk2/hsk2-096-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-097",
+          "hanzi": "饭馆",
+          "pinyin": "fàn guǎn",
+          "hanViet": "Phạn Quán",
+          "meaning": "nhà hàng",
+          "audio": "/audio/hsk2/hsk2-097-word.mp3",
+          "example": {
+            "zh": "饭馆离这里不远。",
+            "pinyin": "fàn guǎn lí zhè lǐ bù yuǎn。",
+            "vi": "Nhà hàng cách đây không xa.",
+            "audio": "/audio/hsk2/hsk2-097-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-098",
+          "hanzi": "过来",
+          "pinyin": "guò lái",
+          "hanViet": "Quá Lai",
+          "meaning": "qua đây; lại đây",
+          "audio": "/audio/hsk2/hsk2-098-word.mp3",
+          "example": {
+            "zh": "我想过来。",
+            "pinyin": "wǒ xiǎng guò lái。",
+            "vi": "Tôi muốn qua đây.",
+            "audio": "/audio/hsk2/hsk2-098-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-099",
+          "hanzi": "过年",
+          "pinyin": "guò nián",
+          "hanViet": "Quá Niên",
+          "meaning": "đón tết",
+          "audio": "/audio/hsk2/hsk2-099-word.mp3",
+          "example": {
+            "zh": "我想过年。",
+            "pinyin": "wǒ xiǎng guò nián。",
+            "vi": "Tôi muốn đón tết.",
+            "audio": "/audio/hsk2/hsk2-099-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-100",
+          "hanzi": "黑色",
+          "pinyin": "hēi sè",
+          "hanViet": "Hắc Sắc",
+          "meaning": "màu đen",
+          "audio": "/audio/hsk2/hsk2-100-word.mp3",
+          "example": {
+            "zh": "我需要黑色。",
+            "pinyin": "wǒ xū yào hēi sè。",
+            "vi": "Tôi cần màu đen.",
+            "audio": "/audio/hsk2/hsk2-100-ex.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "lesson": 6,
+      "title": "Bài 6",
+      "words": [
+        {
+          "id": "hsk2-101",
+          "hanzi": "红色",
+          "pinyin": "hóng sè",
+          "hanViet": "Hồng Sắc",
+          "meaning": "màu đỏ",
+          "audio": "/audio/hsk2/hsk2-101-word.mp3",
+          "example": {
+            "zh": "这里有红色。",
+            "pinyin": "zhè lǐ yǒu hóng sè。",
+            "vi": "Ở đây có màu đỏ.",
+            "audio": "/audio/hsk2/hsk2-101-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-102",
+          "hanzi": "快要",
+          "pinyin": "kuài yào",
+          "hanViet": "Khoái Yếu",
+          "meaning": "sắp; suýt",
+          "audio": "/audio/hsk2/hsk2-102-word.mp3",
+          "example": {
+            "zh": "教学楼快要建成了。",
+            "pinyin": "jiào xué lóu kuài yào jiàn chéng le。",
+            "vi": "Tòa nhà giảng dạy sắp được xây xong rồi.",
+            "audio": "/audio/hsk2/hsk2-102-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-103",
+          "hanzi": "酒店",
+          "pinyin": "jiǔ diàn",
+          "hanViet": "Tửu Điếm",
+          "meaning": "khách sạn",
+          "audio": "/audio/hsk2/hsk2-103-word.mp3",
+          "example": {
+            "zh": "他们住在市中心的酒店",
+            "pinyin": "tā men zhù zài shì zhōng xīn de jiǔ diàn",
+            "vi": "Họ ở tại một khách sạn trung tâm thành phố.",
+            "audio": "/audio/hsk2/hsk2-103-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-104",
+          "hanzi": "开学",
+          "pinyin": "kāi xué",
+          "hanViet": "Khai Học",
+          "meaning": "khai giảng",
+          "audio": "/audio/hsk2/hsk2-104-word.mp3",
+          "example": {
+            "zh": "我想开学。",
+            "pinyin": "wǒ xiǎng kāi xué。",
+            "vi": "Tôi muốn khai giảng.",
+            "audio": "/audio/hsk2/hsk2-104-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-105",
+          "hanzi": "绿色",
+          "pinyin": "lǜ sè",
+          "hanViet": "Lục Sắc",
+          "meaning": "màu xanh lá cây",
+          "audio": "/audio/hsk2/hsk2-105-word.mp3",
+          "example": {
+            "zh": "他是我的绿色。",
+            "pinyin": "tā shì wǒ de lǜ sè。",
+            "vi": "Anh ấy là màu xanh lá cây của tôi.",
+            "audio": "/audio/hsk2/hsk2-105-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-106",
+          "hanzi": "名",
+          "pinyin": "míng",
+          "hanViet": "Danh",
+          "meaning": "tên gọi",
+          "audio": "/audio/hsk2/hsk2-106-word.mp3",
+          "example": {
+            "zh": "地名",
+            "pinyin": "de míng",
+            "vi": "địa danh",
+            "audio": "/audio/hsk2/hsk2-106-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-107",
+          "hanzi": "那么",
+          "pinyin": "nà me",
+          "hanViet": "Na Ma",
+          "meaning": "như thế",
+          "audio": "/audio/hsk2/hsk2-107-word.mp3",
+          "example": {
+            "zh": "我正在学习“那么”这个词。",
+            "pinyin": "wǒ zhèng zài xué xí“nà me”zhè ge cí。",
+            "vi": "Tôi đang học từ “那么”.",
+            "audio": "/audio/hsk2/hsk2-107-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-108",
+          "hanzi": "那样",
+          "pinyin": "nà yàng",
+          "hanViet": "Na Dạng",
+          "meaning": "như thế",
+          "audio": "/audio/hsk2/hsk2-108-word.mp3",
+          "example": {
+            "zh": "我正在学习“那样”这个词。",
+            "pinyin": "wǒ zhèng zài xué xí“nà yàng”zhè ge cí。",
+            "vi": "Tôi đang học từ “那样”.",
+            "audio": "/audio/hsk2/hsk2-108-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-109",
+          "hanzi": "小时候",
+          "pinyin": "xiǎo shí hou",
+          "hanViet": "Tiểu Thời Hậu",
+          "meaning": "hồi nhỏ",
+          "audio": "/audio/hsk2/hsk2-109-word.mp3",
+          "example": {
+            "zh": "我小时候很忙。",
+            "pinyin": "wǒ xiǎo shí hou hěn máng。",
+            "vi": "Hồi nhỏ, tôi rất bận.",
+            "audio": "/audio/hsk2/hsk2-109-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-110",
+          "hanzi": "姓名",
+          "pinyin": "xìng míng",
+          "hanViet": "Tính Danh",
+          "meaning": "họ tên",
+          "audio": "/audio/hsk2/hsk2-110-word.mp3",
+          "example": {
+            "zh": "他的姓名写在证件上。",
+            "pinyin": "tā de xìng míng xiě zài zhèng jiàn shàng。",
+            "vi": "Họ tên của anh ấy được ghi trên giấy tờ.",
+            "audio": "/audio/hsk2/hsk2-110-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-111",
+          "hanzi": "药店",
+          "pinyin": "yào diàn",
+          "hanViet": "Dược Điếm",
+          "meaning": "hiệu thuốc",
+          "audio": "/audio/hsk2/hsk2-111-word.mp3",
+          "example": {
+            "zh": "我去药店。",
+            "pinyin": "wǒ qù yào diàn。",
+            "vi": "Tôi đi đến hiệu thuốc.",
+            "audio": "/audio/hsk2/hsk2-111-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-112",
+          "hanzi": "有意思",
+          "pinyin": "yǒu yì si",
+          "hanViet": "Hữu Ý Tư",
+          "meaning": "thú vị",
+          "audio": "/audio/hsk2/hsk2-112-word.mp3",
+          "example": {
+            "zh": "这个很有意思。",
+            "pinyin": "zhè ge hěn yǒu yì si。",
+            "vi": "Cái này rất thú vị.",
+            "audio": "/audio/hsk2/hsk2-112-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-113",
+          "hanzi": "周",
+          "pinyin": "zhōu",
+          "hanViet": "Chu",
+          "meaning": "tuần",
+          "audio": "/audio/hsk2/hsk2-113-word.mp3",
+          "example": {
+            "zh": "我周很忙。",
+            "pinyin": "wǒ zhōu hěn máng。",
+            "vi": "Tuần, tôi rất bận.",
+            "audio": "/audio/hsk2/hsk2-113-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-114",
+          "hanzi": "这样",
+          "pinyin": "zhè yàng",
+          "hanViet": "Giá Dạng",
+          "meaning": "như vậy; thế này",
+          "audio": "/audio/hsk2/hsk2-114-word.mp3",
+          "example": {
+            "zh": "事情怎么弄成这样了？",
+            "pinyin": "shì qing zěn me lòng chéng zhè yàng le？",
+            "vi": "Sao chuyện lại thành ra thế này?",
+            "audio": "/audio/hsk2/hsk2-114-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-115",
+          "hanzi": "面",
+          "pinyin": "miàn",
+          "hanViet": "Diện",
+          "meaning": "mặt; bề mặt; phương diện; tấm/mặt (lượng từ); hậu tố chỉ phương vị",
+          "audio": "/audio/hsk2/hsk2-115-word.mp3",
+          "example": {
+            "zh": "房间里有一面大镜子。",
+            "pinyin": "fáng jiān lǐ yǒu yī miàn dà jìng zi。",
+            "vi": "Trong phòng có một tấm gương lớn.",
+            "audio": "/audio/hsk2/hsk2-115-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-116",
+          "hanzi": "头",
+          "pinyin": "tóu",
+          "hanViet": "Đầu",
+          "meaning": "đầu; phần đầu; con (lượng từ cho gia súc)",
+          "audio": "/audio/hsk2/hsk2-116-word.mp3",
+          "example": {
+            "zh": "他低着头思考了很久，才慢慢开口。",
+            "pinyin": "tā dī zhe tóu sī kǎo le hěn jiǔ，cái màn màn kāi kǒu。",
+            "vi": "Anh ấy cúi đầu suy nghĩ rất lâu, rồi mới từ từ mở lời.",
+            "audio": "/audio/hsk2/hsk2-116-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-117",
+          "hanzi": "花",
+          "pinyin": "huā",
+          "hanViet": "Hoa",
+          "meaning": "tiêu xài",
+          "audio": "/audio/hsk2/hsk2-117-word.mp3",
+          "example": {
+            "zh": "我想花。",
+            "pinyin": "wǒ xiǎng huā。",
+            "vi": "Tôi muốn tiêu xài.",
+            "audio": "/audio/hsk2/hsk2-117-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-118",
+          "hanzi": "站",
+          "pinyin": "zhàn",
+          "hanViet": "Trạm",
+          "meaning": "trạm; ga",
+          "audio": "/audio/hsk2/hsk2-118-word.mp3",
+          "example": {
+            "zh": "这是站。",
+            "pinyin": "zhè shì zhàn。",
+            "vi": "Đây là trạm.",
+            "audio": "/audio/hsk2/hsk2-118-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-119",
+          "hanzi": "啊",
+          "pinyin": "a",
+          "hanViet": "A",
+          "meaning": "từ đệm cuối câu (trong các ngữ cảnh khác nhau thì có sắc thái nghĩa khác nhau)",
+          "audio": "/audio/hsk2/hsk2-119-word.mp3",
+          "example": {
+            "zh": "你找谁啊？",
+            "pinyin": "nǐ zhǎo shuí a？",
+            "vi": "Bạn tìm ai đấy?",
+            "audio": "/audio/hsk2/hsk2-119-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-120",
+          "hanzi": "一会儿",
+          "pinyin": "yíhuìr",
+          "hanViet": "Nhất Hội Nhi",
+          "meaning": "lúc thì...",
+          "audio": "/audio/hsk2/hsk2-120-word.mp3",
+          "example": {
+            "zh": "孩子一会儿哭，一会儿闹。",
+            "pinyin": "hái zi yíhuìr kū，yíhuìr nào。",
+            "vi": "Đứa trẻ lúc thì khóc, lúc thì quấy.",
+            "audio": "/audio/hsk2/hsk2-120-ex.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "lesson": 7,
+      "title": "Bài 7",
+      "words": [
+        {
+          "id": "hsk2-121",
+          "hanzi": "爱好",
+          "pinyin": "ài hào",
+          "hanViet": "Ái Hảo",
+          "meaning": "(động từ) yêu thích; (danh từ) sở thích (nghĩa tích cực)",
+          "audio": "/audio/hsk2/hsk2-121-word.mp3",
+          "example": {
+            "zh": "爱好是体育。",
+            "pinyin": "ài hào shì tǐ yù。",
+            "vi": "Sở thích là thể thao.",
+            "audio": "/audio/hsk2/hsk2-121-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-122",
+          "hanzi": "班",
+          "pinyin": "bān",
+          "hanViet": "Ban",
+          "meaning": "lớp; ca",
+          "audio": "/audio/hsk2/hsk2-122-word.mp3",
+          "example": {
+            "zh": "这是班。",
+            "pinyin": "zhè shì bān。",
+            "vi": "Đây là lớp.",
+            "audio": "/audio/hsk2/hsk2-122-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-123",
+          "hanzi": "帮",
+          "pinyin": "bāng",
+          "hanViet": "Bang",
+          "meaning": "giúp",
+          "audio": "/audio/hsk2/hsk2-123-word.mp3",
+          "example": {
+            "zh": "我想帮。",
+            "pinyin": "wǒ xiǎng bāng。",
+            "vi": "Tôi muốn giúp.",
+            "audio": "/audio/hsk2/hsk2-123-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-124",
+          "hanzi": "帮忙",
+          "pinyin": "bāng máng",
+          "hanViet": "Bang Mang",
+          "meaning": "giúp đỡ (việc cụ thể)",
+          "audio": "/audio/hsk2/hsk2-124-word.mp3",
+          "example": {
+            "zh": "我想帮忙。",
+            "pinyin": "wǒ xiǎng bāng máng。",
+            "vi": "Tôi muốn giúp đỡ (việc cụ thể).",
+            "audio": "/audio/hsk2/hsk2-124-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-125",
+          "hanzi": "包",
+          "pinyin": "bāo",
+          "hanViet": "Bao",
+          "meaning": "túi",
+          "audio": "/audio/hsk2/hsk2-125-word.mp3",
+          "example": {
+            "zh": "钱包",
+            "pinyin": "qián bāo",
+            "vi": "ví sách",
+            "audio": "/audio/hsk2/hsk2-125-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-126",
+          "hanzi": "本子",
+          "pinyin": "běn zi",
+          "hanViet": "Bản Tử",
+          "meaning": "vở; tập",
+          "audio": "/audio/hsk2/hsk2-126-word.mp3",
+          "example": {
+            "zh": "这是我的本子。",
+            "pinyin": "zhè shì wǒ de běn zi。",
+            "vi": "Đây là vở của tôi.",
+            "audio": "/audio/hsk2/hsk2-126-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-127",
+          "hanzi": "车站",
+          "pinyin": "chē zhàn",
+          "hanViet": "Xa Trạm",
+          "meaning": "ga; bến xe",
+          "audio": "/audio/hsk2/hsk2-127-word.mp3",
+          "example": {
+            "zh": "这是车站。",
+            "pinyin": "zhè shì chē zhàn。",
+            "vi": "Đây là ga.",
+            "audio": "/audio/hsk2/hsk2-127-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-128",
+          "hanzi": "出来",
+          "pinyin": "chū lái",
+          "hanViet": "Xuất Lai",
+          "meaning": "đi ra; xuất hiện",
+          "audio": "/audio/hsk2/hsk2-128-word.mp3",
+          "example": {
+            "zh": "请出来一下。",
+            "pinyin": "qǐng chū lái yī xià。",
+            "vi": "Hãy ra ngoài một chút.",
+            "audio": "/audio/hsk2/hsk2-128-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-129",
+          "hanzi": "出去",
+          "pinyin": "chū qù",
+          "hanViet": "Xuất Khứ",
+          "meaning": "ra ngoài",
+          "audio": "/audio/hsk2/hsk2-129-word.mp3",
+          "example": {
+            "zh": "我想出去走走。",
+            "pinyin": "wǒ xiǎng chū qù zǒu zǒu。",
+            "vi": "Tôi muốn ra ngoài đi dạo.",
+            "audio": "/audio/hsk2/hsk2-129-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-130",
+          "hanzi": "床",
+          "pinyin": "chuáng",
+          "hanViet": "Sàng",
+          "meaning": "giường",
+          "audio": "/audio/hsk2/hsk2-130-word.mp3",
+          "example": {
+            "zh": "双人床",
+            "pinyin": "shuāng rén chuáng",
+            "vi": "giường đôi",
+            "audio": "/audio/hsk2/hsk2-130-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-131",
+          "hanzi": "打",
+          "pinyin": "dǎ",
+          "hanViet": "Đả",
+          "meaning": "(dùng tay) đánh",
+          "audio": "/audio/hsk2/hsk2-131-word.mp3",
+          "example": {
+            "zh": "我想打。",
+            "pinyin": "wǒ xiǎng dǎ。",
+            "vi": "Tôi muốn đánh.",
+            "audio": "/audio/hsk2/hsk2-131-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-132",
+          "hanzi": "打车",
+          "pinyin": "dǎ chē",
+          "hanViet": "Đả Xa",
+          "meaning": "bắt xe",
+          "audio": "/audio/hsk2/hsk2-132-word.mp3",
+          "example": {
+            "zh": "下雨了，打车吧。",
+            "pinyin": "xià yǔ liǎo， dǎ chē ba。",
+            "vi": "Trời mưa rồi, bắt xe đi.",
+            "audio": "/audio/hsk2/hsk2-132-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-133",
+          "hanzi": "打开",
+          "pinyin": "dǎ kāi",
+          "hanViet": "Đả Khai",
+          "meaning": "mở ra",
+          "audio": "/audio/hsk2/hsk2-133-word.mp3",
+          "example": {
+            "zh": "我想打开。",
+            "pinyin": "wǒ xiǎng dǎ kāi。",
+            "vi": "Tôi muốn mở ra.",
+            "audio": "/audio/hsk2/hsk2-133-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-134",
+          "hanzi": "地",
+          "pinyin": "de",
+          "hanViet": "Địa",
+          "meaning": "trợ từ, biểu thị bộ phận đứng trước nó là 1 trạng từ (trạng từ + 地 + tính từ / động từ)",
+          "audio": "/audio/hsk2/hsk2-134-word.mp3",
+          "example": {
+            "zh": "他认真地学习。",
+            "pinyin": "tā rèn zhēn de xué xí。",
+            "vi": "Anh ấy học một cách nghiêm túc.",
+            "audio": "/audio/hsk2/hsk2-134-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-135",
+          "hanzi": "点",
+          "pinyin": "diǎn",
+          "hanViet": "Điểm",
+          "meaning": "chỉ; chấm; gọi/đặt (món); điểm",
+          "audio": "/audio/hsk2/hsk2-135-word.mp3",
+          "example": {
+            "zh": "他点了三个菜。",
+            "pinyin": "tā diǎn le sān ge cài。",
+            "vi": "Anh ấy gọi ba món ăn.",
+            "audio": "/audio/hsk2/hsk2-135-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-136",
+          "hanzi": "动",
+          "pinyin": "dòng",
+          "hanViet": "Động",
+          "meaning": "chuyển động",
+          "audio": "/audio/hsk2/hsk2-136-word.mp3",
+          "example": {
+            "zh": "躺着不动",
+            "pinyin": "tǎng zháo bù dòng",
+            "vi": "Nằm yên không động đậy",
+            "audio": "/audio/hsk2/hsk2-136-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-137",
+          "hanzi": "飞",
+          "pinyin": "fēi",
+          "hanViet": "Phi",
+          "meaning": "bay",
+          "audio": "/audio/hsk2/hsk2-137-word.mp3",
+          "example": {
+            "zh": "我想飞。",
+            "pinyin": "wǒ xiǎng fēi。",
+            "vi": "Tôi muốn bay.",
+            "audio": "/audio/hsk2/hsk2-137-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-138",
+          "hanzi": "告诉",
+          "pinyin": "gào su",
+          "hanViet": "Cáo Tố",
+          "meaning": "nói với; nhắn",
+          "audio": "/audio/hsk2/hsk2-138-word.mp3",
+          "example": {
+            "zh": "请告诉我你的名字。",
+            "pinyin": "qǐng gào su wǒ nǐ de míng zi。",
+            "vi": "Hãy cho tôi biết tên bạn.",
+            "audio": "/audio/hsk2/hsk2-138-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-139",
+          "hanzi": "跟",
+          "pinyin": "gēn",
+          "hanViet": "Cân",
+          "meaning": "đi theo; cùng; với",
+          "audio": "/audio/hsk2/hsk2-139-word.mp3",
+          "example": {
+            "zh": "我跟你一块儿走。",
+            "pinyin": "wǒ gēn nǐ yī kuài r zǒu。",
+            "vi": "Tôi sẽ đi cùng bạn.",
+            "audio": "/audio/hsk2/hsk2-139-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-140",
+          "hanzi": "过",
+          "pinyin": "guo",
+          "hanViet": "Quá",
+          "meaning": "đã từng; xong; rồi (trợ từ)",
+          "audio": "/audio/hsk2/hsk2-140-word.mp3",
+          "example": {
+            "zh": "吃过饭再走。",
+            "pinyin": "chī guo fàn zài zǒu。",
+            "vi": "ăn xong rồi lại đi",
+            "audio": "/audio/hsk2/hsk2-140-ex.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "lesson": 8,
+      "title": "Bài 8",
+      "words": [
+        {
+          "id": "hsk2-141",
+          "hanzi": "还是",
+          "pinyin": "hái shi",
+          "hanViet": "Hoàn Thị",
+          "meaning": "vẫn; cứ; hoặc; hay là",
+          "audio": "/audio/hsk2/hsk2-141-word.mp3",
+          "example": {
+            "zh": "你还是帮他个忙吧。",
+            "pinyin": "nǐ hái shi bāng tā gè máng ba。",
+            "vi": "Bạn vẫn nên giúp anh ta đi.",
+            "audio": "/audio/hsk2/hsk2-141-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-142",
+          "hanzi": "红茶",
+          "pinyin": "hóng chá",
+          "hanViet": "Hồng Trà",
+          "meaning": "hồng trà; trà đen",
+          "audio": "/audio/hsk2/hsk2-142-word.mp3",
+          "example": {
+            "zh": "我看到了红茶。",
+            "pinyin": "wǒ kàn dào le hóng chá。",
+            "vi": "Tôi đã nhìn thấy hồng trà.",
+            "audio": "/audio/hsk2/hsk2-142-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-143",
+          "hanzi": "后面",
+          "pinyin": "hòu miàn",
+          "hanViet": "Hậu Diện",
+          "meaning": "phía sau; đằng sau",
+          "audio": "/audio/hsk2/hsk2-143-word.mp3",
+          "example": {
+            "zh": "我看到了后面。",
+            "pinyin": "wǒ kàn dào le hòu miàn。",
+            "vi": "Tôi đã nhìn thấy phía sau.",
+            "audio": "/audio/hsk2/hsk2-143-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-144",
+          "hanzi": "花",
+          "pinyin": "huā",
+          "hanViet": "Hoa",
+          "meaning": "hoa",
+          "audio": "/audio/hsk2/hsk2-144-word.mp3",
+          "example": {
+            "zh": "这朵花很漂亮。",
+            "pinyin": "zhè duǒ huā hěn piào liang。",
+            "vi": "Bông hoa này rất đẹp.",
+            "audio": "/audio/hsk2/hsk2-144-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-145",
+          "hanzi": "坏",
+          "pinyin": "huài",
+          "hanViet": "Hoại",
+          "meaning": "xấu; không tốt; hư; hỏng",
+          "audio": "/audio/hsk2/hsk2-145-word.mp3",
+          "example": {
+            "zh": "天热，剩饭容易坏。",
+            "pinyin": "tiān rè， shèng fàn róng yì huài。",
+            "vi": "Thức ăn thừa dễ bị hỏng khi trời nóng.",
+            "audio": "/audio/hsk2/hsk2-145-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-146",
+          "hanzi": "回来",
+          "pinyin": "huílái",
+          "hanViet": "Hồi Lai",
+          "meaning": "trở về; quay lại",
+          "audio": "/audio/hsk2/hsk2-146-word.mp3",
+          "example": {
+            "zh": "我马上回来。",
+            "pinyin": "wǒ mǎ shàng huílái。",
+            "vi": "Tôi sẽ quay lại ngay.",
+            "audio": "/audio/hsk2/hsk2-146-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-147",
+          "hanzi": "回去",
+          "pinyin": "huíqù",
+          "hanViet": "Hồi Khứ",
+          "meaning": "trở về",
+          "audio": "/audio/hsk2/hsk2-147-word.mp3",
+          "example": {
+            "zh": "我明天回去。",
+            "pinyin": "wǒ míng tiān huíqù。",
+            "vi": "Ngày mai tôi quay về.",
+            "audio": "/audio/hsk2/hsk2-147-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-148",
+          "hanzi": "机票",
+          "pinyin": "jī piào",
+          "hanViet": "Cơ Phiếu",
+          "meaning": "vé máy bay",
+          "audio": "/audio/hsk2/hsk2-148-word.mp3",
+          "example": {
+            "zh": "这是我的机票。",
+            "pinyin": "zhè shì wǒ de jī piào。",
+            "vi": "Đây là vé máy bay của tôi.",
+            "audio": "/audio/hsk2/hsk2-148-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-149",
+          "hanzi": "记得",
+          "pinyin": "jì de",
+          "hanViet": "Ký Đắc",
+          "meaning": "nhớ (lại); còn nhớ",
+          "audio": "/audio/hsk2/hsk2-149-word.mp3",
+          "example": {
+            "zh": "我记得他的名字。",
+            "pinyin": "wǒ jì de tā de míng zi。",
+            "vi": "Tôi nhớ tên anh ấy.",
+            "audio": "/audio/hsk2/hsk2-149-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-150",
+          "hanzi": "间",
+          "pinyin": "jiān",
+          "hanViet": "Gian",
+          "meaning": "(danh từ đơn vị) gian; buồng (phòng)",
+          "audio": "/audio/hsk2/hsk2-150-word.mp3",
+          "example": {
+            "zh": "这是一间教室。",
+            "pinyin": "zhè shì yī jiān jiào shì。",
+            "vi": "Đây là một phòng học.",
+            "audio": "/audio/hsk2/hsk2-150-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-151",
+          "hanzi": "教",
+          "pinyin": "jiāo",
+          "hanViet": "Giáo",
+          "meaning": "dạy",
+          "audio": "/audio/hsk2/hsk2-151-word.mp3",
+          "example": {
+            "zh": "我想教。",
+            "pinyin": "wǒ xiǎng jiāo。",
+            "vi": "Tôi muốn dạy.",
+            "audio": "/audio/hsk2/hsk2-151-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-152",
+          "hanzi": "进来",
+          "pinyin": "jìn lái",
+          "hanViet": "Tiến Lai",
+          "meaning": "đi vào; vào đây",
+          "audio": "/audio/hsk2/hsk2-152-word.mp3",
+          "example": {
+            "zh": "他从外边进来了。",
+            "pinyin": "tā cóng wài bian jìn lái liǎo。",
+            "vi": "Anh ấy từ bên ngoài đi vào.",
+            "audio": "/audio/hsk2/hsk2-152-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-153",
+          "hanzi": "进去",
+          "pinyin": "jìn qù",
+          "hanViet": "Tiến Khứ",
+          "meaning": "vào trong",
+          "audio": "/audio/hsk2/hsk2-153-word.mp3",
+          "example": {
+            "zh": "你可以进去。",
+            "pinyin": "nǐ kě yǐ jìn qù。",
+            "vi": "Bạn có thể đi vào.",
+            "audio": "/audio/hsk2/hsk2-153-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-154",
+          "hanzi": "考",
+          "pinyin": "kǎo",
+          "hanViet": "Khảo",
+          "meaning": "thi; kiểm tra",
+          "audio": "/audio/hsk2/hsk2-154-word.mp3",
+          "example": {
+            "zh": "我想考。",
+            "pinyin": "wǒ xiǎng kǎo。",
+            "vi": "Tôi muốn thi.",
+            "audio": "/audio/hsk2/hsk2-154-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-155",
+          "hanzi": "裤子",
+          "pinyin": "kù zi",
+          "hanViet": "Khố Tử",
+          "meaning": "quần",
+          "audio": "/audio/hsk2/hsk2-155-word.mp3",
+          "example": {
+            "zh": "我看到了裤子。",
+            "pinyin": "wǒ kàn dào le kù zi。",
+            "vi": "Tôi đã nhìn thấy quần.",
+            "audio": "/audio/hsk2/hsk2-155-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-156",
+          "hanzi": "里面",
+          "pinyin": "lǐ miàn",
+          "hanViet": "Lý Diện",
+          "meaning": "bên trong",
+          "audio": "/audio/hsk2/hsk2-156-word.mp3",
+          "example": {
+            "zh": "我看到了里面。",
+            "pinyin": "wǒ kàn dào le lǐ miàn。",
+            "vi": "Tôi đã nhìn thấy bên trong.",
+            "audio": "/audio/hsk2/hsk2-156-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-157",
+          "hanzi": "楼",
+          "pinyin": "lóu",
+          "hanViet": "Lâu",
+          "meaning": "tầng; lầu",
+          "audio": "/audio/hsk2/hsk2-157-word.mp3",
+          "example": {
+            "zh": "我住在三楼。",
+            "pinyin": "wǒ zhù zài sān lóu。",
+            "vi": "Tôi sống ở tầng ba.",
+            "audio": "/audio/hsk2/hsk2-157-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-158",
+          "hanzi": "路上",
+          "pinyin": "lù shang",
+          "hanViet": "Lộ Thượng",
+          "meaning": "trên đường",
+          "audio": "/audio/hsk2/hsk2-158-word.mp3",
+          "example": {
+            "zh": "学校在路上。",
+            "pinyin": "xué xiào zài lù shang。",
+            "vi": "Trường học ở trên đường.",
+            "audio": "/audio/hsk2/hsk2-158-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-159",
+          "hanzi": "绿茶",
+          "pinyin": "lǜ chá",
+          "hanViet": "Lục Trà",
+          "meaning": "trà xanh",
+          "audio": "/audio/hsk2/hsk2-159-word.mp3",
+          "example": {
+            "zh": "我看到了绿茶。",
+            "pinyin": "wǒ kàn dào le lǜ chá。",
+            "vi": "Tôi đã nhìn thấy trà xanh.",
+            "audio": "/audio/hsk2/hsk2-159-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-160",
+          "hanzi": "没意思",
+          "pinyin": "méi yì si",
+          "hanViet": "Một Ý Tư",
+          "meaning": "tẻ nhạt; không thú vị; chán",
+          "audio": "/audio/hsk2/hsk2-160-word.mp3",
+          "example": {
+            "zh": "这部小说没意思",
+            "pinyin": "zhè bù xiǎo shuō méi yì si",
+            "vi": "Cuốn tiểu thuyết này không thú vị.",
+            "audio": "/audio/hsk2/hsk2-160-ex.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "lesson": 9,
+      "title": "Bài 9",
+      "words": [
+        {
+          "id": "hsk2-161",
+          "hanzi": "门口",
+          "pinyin": "mén kǒu",
+          "hanViet": "Môn Khẩu",
+          "meaning": "cửa; cổng",
+          "audio": "/audio/hsk2/hsk2-161-word.mp3",
+          "example": {
+            "zh": "学校在门口。",
+            "pinyin": "xué xiào zài mén kǒu。",
+            "vi": "Trường học ở cửa.",
+            "audio": "/audio/hsk2/hsk2-161-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-162",
+          "hanzi": "门票",
+          "pinyin": "mén piào",
+          "hanViet": "Môn Phiếu",
+          "meaning": "vé vào cửa",
+          "audio": "/audio/hsk2/hsk2-162-word.mp3",
+          "example": {
+            "zh": "这是门票。",
+            "pinyin": "zhè shì mén piào。",
+            "vi": "Đây là vé vào cửa.",
+            "audio": "/audio/hsk2/hsk2-162-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-163",
+          "hanzi": "拿",
+          "pinyin": "ná",
+          "hanViet": "Nã",
+          "meaning": "cầm; cầm lấy",
+          "audio": "/audio/hsk2/hsk2-163-word.mp3",
+          "example": {
+            "zh": "手里拿着书",
+            "pinyin": "shǒu lǐ ná zháo shū",
+            "vi": "cầm sách trong tay",
+            "audio": "/audio/hsk2/hsk2-163-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-164",
+          "hanzi": "奶茶",
+          "pinyin": "nǎi chá",
+          "hanViet": "Nãi Trà",
+          "meaning": "trà sữa",
+          "audio": "/audio/hsk2/hsk2-164-word.mp3",
+          "example": {
+            "zh": "我看到了奶茶。",
+            "pinyin": "wǒ kàn dào le nǎi chá。",
+            "vi": "Tôi đã nhìn thấy trà sữa.",
+            "audio": "/audio/hsk2/hsk2-164-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-165",
+          "hanzi": "奶奶",
+          "pinyin": "nǎi nai",
+          "hanViet": "Nãi Nãi",
+          "meaning": "bà nội",
+          "audio": "/audio/hsk2/hsk2-165-word.mp3",
+          "example": {
+            "zh": "我奶奶身体很好。",
+            "pinyin": "wǒ nǎi nai shēn tǐ hěn hǎo。",
+            "vi": "Bà nội tôi rất khỏe.",
+            "audio": "/audio/hsk2/hsk2-165-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-166",
+          "hanzi": "男孩儿",
+          "pinyin": "nán hái r",
+          "hanViet": "Nam Hài Nhi",
+          "meaning": "cậu bé",
+          "audio": "/audio/hsk2/hsk2-166-word.mp3",
+          "example": {
+            "zh": "他是男孩儿。",
+            "pinyin": "tā shì nán hái r。",
+            "vi": "Anh ấy là cậu bé.",
+            "audio": "/audio/hsk2/hsk2-166-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-167",
+          "hanzi": "女孩儿",
+          "pinyin": "nǚ hái r",
+          "hanViet": "Nữ Hài Nhi",
+          "meaning": "cô gái",
+          "audio": "/audio/hsk2/hsk2-167-word.mp3",
+          "example": {
+            "zh": "他是女孩儿。",
+            "pinyin": "tā shì nǚ hái r。",
+            "vi": "Anh ấy là cô gái.",
+            "audio": "/audio/hsk2/hsk2-167-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-168",
+          "hanzi": "跑",
+          "pinyin": "pǎo",
+          "hanViet": "Bào",
+          "meaning": "chạy",
+          "audio": "/audio/hsk2/hsk2-168-word.mp3",
+          "example": {
+            "zh": "我想跑。",
+            "pinyin": "wǒ xiǎng pǎo。",
+            "vi": "Tôi muốn chạy.",
+            "audio": "/audio/hsk2/hsk2-168-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-169",
+          "hanzi": "起来",
+          "pinyin": "qǐlái",
+          "hanViet": "Khởi Lai",
+          "meaning": "lên; dậy (hậu tố sau động từ)",
+          "audio": "/audio/hsk2/hsk2-169-word.mp3",
+          "example": {
+            "zh": "请站起来。",
+            "pinyin": "qǐng zhàn qǐ lai。",
+            "vi": "Hãy đứng dậy.",
+            "audio": "/audio/hsk2/hsk2-169-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-170",
+          "hanzi": "前面",
+          "pinyin": "qián miàn",
+          "hanViet": "Tiền Diện",
+          "meaning": "phía trước; đằng trước",
+          "audio": "/audio/hsk2/hsk2-170-word.mp3",
+          "example": {
+            "zh": "我看到了前面。",
+            "pinyin": "wǒ kàn dào le qián miàn。",
+            "vi": "Tôi đã nhìn thấy phía trước.",
+            "audio": "/audio/hsk2/hsk2-170-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-171",
+          "hanzi": "球",
+          "pinyin": "qiú",
+          "hanViet": "Cầu",
+          "meaning": "bóng",
+          "audio": "/audio/hsk2/hsk2-171-word.mp3",
+          "example": {
+            "zh": "这是我的球。",
+            "pinyin": "zhè shì wǒ de qiú。",
+            "vi": "Đây là bóng của tôi.",
+            "audio": "/audio/hsk2/hsk2-171-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-172",
+          "hanzi": "肉",
+          "pinyin": "ròu",
+          "hanViet": "Nhục",
+          "meaning": "thịt",
+          "audio": "/audio/hsk2/hsk2-172-word.mp3",
+          "example": {
+            "zh": "猪肉",
+            "pinyin": "zhū ròu",
+            "vi": "thịt lợn",
+            "audio": "/audio/hsk2/hsk2-172-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-173",
+          "hanzi": "商场",
+          "pinyin": "shāng chǎng",
+          "hanViet": "Thương Trường",
+          "meaning": "trung tâm mua sắm",
+          "audio": "/audio/hsk2/hsk2-173-word.mp3",
+          "example": {
+            "zh": "我去商场。",
+            "pinyin": "wǒ qù shāng chǎng。",
+            "vi": "Tôi đi đến trung tâm mua sắm.",
+            "audio": "/audio/hsk2/hsk2-173-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-174",
+          "hanzi": "上来",
+          "pinyin": "shàng lái",
+          "hanViet": "Thượng Lai",
+          "meaning": "lên",
+          "audio": "/audio/hsk2/hsk2-174-word.mp3",
+          "example": {
+            "zh": "我们也上来。",
+            "pinyin": "wǒ men yě shàng lái。",
+            "vi": "Chúng tôi cũng lên.",
+            "audio": "/audio/hsk2/hsk2-174-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-175",
+          "hanzi": "上面",
+          "pinyin": "shàng miàn",
+          "hanViet": "Thượng Diện",
+          "meaning": "mặt trên; phía trên",
+          "audio": "/audio/hsk2/hsk2-175-word.mp3",
+          "example": {
+            "zh": "我看到了上面。",
+            "pinyin": "wǒ kàn dào le shàng miàn。",
+            "vi": "Tôi đã nhìn thấy mặt trên.",
+            "audio": "/audio/hsk2/hsk2-175-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-176",
+          "hanzi": "上去",
+          "pinyin": "shàng qù",
+          "hanViet": "Thượng Khứ",
+          "meaning": "đi lên",
+          "audio": "/audio/hsk2/hsk2-176-word.mp3",
+          "example": {
+            "zh": "我们也上去。",
+            "pinyin": "wǒ men yě shàng qù。",
+            "vi": "Chúng tôi cũng đi lên.",
+            "audio": "/audio/hsk2/hsk2-176-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-177",
+          "hanzi": "上网",
+          "pinyin": "shàng wǎng",
+          "hanViet": "Thượng Võng",
+          "meaning": "lên mạng",
+          "audio": "/audio/hsk2/hsk2-177-word.mp3",
+          "example": {
+            "zh": "我想上网。",
+            "pinyin": "wǒ xiǎng shàng wǎng。",
+            "vi": "Tôi muốn lên mạng.",
+            "audio": "/audio/hsk2/hsk2-177-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-178",
+          "hanzi": "时",
+          "pinyin": "shí",
+          "hanViet": "Thời",
+          "meaning": "thời gian; khi",
+          "audio": "/audio/hsk2/hsk2-178-word.mp3",
+          "example": {
+            "zh": "我看到了时。",
+            "pinyin": "wǒ kàn dào le shí。",
+            "vi": "Tôi đã nhìn thấy thời gian.",
+            "audio": "/audio/hsk2/hsk2-178-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-179",
+          "hanzi": "手",
+          "pinyin": "shǒu",
+          "hanViet": "Thủ",
+          "meaning": "tay",
+          "audio": "/audio/hsk2/hsk2-179-word.mp3",
+          "example": {
+            "zh": "这是手。",
+            "pinyin": "zhè shì shǒu。",
+            "vi": "Đây là tay.",
+            "audio": "/audio/hsk2/hsk2-179-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-180",
+          "hanzi": "书包",
+          "pinyin": "shū bāo",
+          "hanViet": "Thư Bao",
+          "meaning": "túi sách; cặp sách",
+          "audio": "/audio/hsk2/hsk2-180-word.mp3",
+          "example": {
+            "zh": "这是我的书包。",
+            "pinyin": "zhè shì wǒ de shū bāo。",
+            "vi": "Đây là túi sách của tôi.",
+            "audio": "/audio/hsk2/hsk2-180-ex.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "lesson": 10,
+      "title": "Bài 10",
+      "words": [
+        {
+          "id": "hsk2-181",
+          "hanzi": "踢",
+          "pinyin": "tī",
+          "hanViet": "Thích",
+          "meaning": "đá (bằng chân); chơi (môn bóng)",
+          "audio": "/audio/hsk2/hsk2-181-word.mp3",
+          "example": {
+            "zh": "他不小心踢到了桌脚。",
+            "pinyin": "tā bù xiǎo xīn tī dào le zhuō jiǎo。",
+            "vi": "Anh ấy vô ý đá trúng chân bàn.",
+            "audio": "/audio/hsk2/hsk2-181-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-182",
+          "hanzi": "外国",
+          "pinyin": "wài guó",
+          "hanViet": "Ngoại Quốc",
+          "meaning": "ngoại quốc; nước ngoài",
+          "audio": "/audio/hsk2/hsk2-182-word.mp3",
+          "example": {
+            "zh": "这是外国。",
+            "pinyin": "zhè shì wài guó。",
+            "vi": "Đây là ngoại quốc.",
+            "audio": "/audio/hsk2/hsk2-182-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-183",
+          "hanzi": "外面",
+          "pinyin": "wài miàn",
+          "hanViet": "Ngoại Diện",
+          "meaning": "bề ngoài",
+          "audio": "/audio/hsk2/hsk2-183-word.mp3",
+          "example": {
+            "zh": "我看到了外面。",
+            "pinyin": "wǒ kàn dào le wài miàn。",
+            "vi": "Tôi đã nhìn thấy bề ngoài.",
+            "audio": "/audio/hsk2/hsk2-183-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-184",
+          "hanzi": "网上",
+          "pinyin": "wǎng shang",
+          "hanViet": "Võng Thượng",
+          "meaning": "trực tuyến; trên mạng",
+          "audio": "/audio/hsk2/hsk2-184-word.mp3",
+          "example": {
+            "zh": "我在网上买书。",
+            "pinyin": "wǒ zài wǎng shang mǎi shū。",
+            "vi": "Tôi mua sách trên mạng.",
+            "audio": "/audio/hsk2/hsk2-184-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-185",
+          "hanzi": "忘",
+          "pinyin": "wàng",
+          "hanViet": "Vong",
+          "meaning": "quên",
+          "audio": "/audio/hsk2/hsk2-185-word.mp3",
+          "example": {
+            "zh": "永远忘不了",
+            "pinyin": "yǒng yuǎn wàng bù le",
+            "vi": "không bao giờ quên",
+            "audio": "/audio/hsk2/hsk2-185-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-186",
+          "hanzi": "洗手间",
+          "pinyin": "xǐ shǒu jiān",
+          "hanViet": "Tẩy Thủ Gian",
+          "meaning": "nhà vệ sinh",
+          "audio": "/audio/hsk2/hsk2-186-word.mp3",
+          "example": {
+            "zh": "洗手间在哪儿？",
+            "pinyin": "xǐ shǒu jiān zài nǎ r？",
+            "vi": "Nhà vệ sinh ở đâu?",
+            "audio": "/audio/hsk2/hsk2-186-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-187",
+          "hanzi": "下来",
+          "pinyin": "xià lái",
+          "hanViet": "Hạ Lai",
+          "meaning": "xuống dưới",
+          "audio": "/audio/hsk2/hsk2-187-word.mp3",
+          "example": {
+            "zh": "我们也下来。",
+            "pinyin": "wǒ men yě xià lái。",
+            "vi": "Chúng tôi cũng xuống dưới.",
+            "audio": "/audio/hsk2/hsk2-187-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-188",
+          "hanzi": "下面",
+          "pinyin": "xià miàn",
+          "hanViet": "Hạ Diện",
+          "meaning": "phía dưới; ở dưới",
+          "audio": "/audio/hsk2/hsk2-188-word.mp3",
+          "example": {
+            "zh": "我看到了下面。",
+            "pinyin": "wǒ kàn dào le xià miàn。",
+            "vi": "Tôi đã nhìn thấy phía dưới.",
+            "audio": "/audio/hsk2/hsk2-188-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-189",
+          "hanzi": "下去",
+          "pinyin": "xià qù",
+          "hanViet": "Hạ Khứ",
+          "meaning": "xuống; đi xuống",
+          "audio": "/audio/hsk2/hsk2-189-word.mp3",
+          "example": {
+            "zh": "我们也下去。",
+            "pinyin": "wǒ men yě xià qù。",
+            "vi": "Chúng tôi cũng xuống.",
+            "audio": "/audio/hsk2/hsk2-189-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-190",
+          "hanzi": "小孩儿",
+          "pinyin": "xiǎo hái r",
+          "hanViet": "Tiểu Hài Nhi",
+          "meaning": "trẻ con",
+          "audio": "/audio/hsk2/hsk2-190-word.mp3",
+          "example": {
+            "zh": "他是小孩儿。",
+            "pinyin": "tā shì xiǎo hái r。",
+            "vi": "Anh ấy là trẻ con.",
+            "audio": "/audio/hsk2/hsk2-190-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-191",
+          "hanzi": "爷爷",
+          "pinyin": "yé ye",
+          "hanViet": "Gia Gia",
+          "meaning": "ông nội",
+          "audio": "/audio/hsk2/hsk2-191-word.mp3",
+          "example": {
+            "zh": "这是我的爷爷。",
+            "pinyin": "zhè shì wǒ de yé ye。",
+            "vi": "Đây là ông nội của tôi.",
+            "audio": "/audio/hsk2/hsk2-191-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-192",
+          "hanzi": "游",
+          "pinyin": "yóu",
+          "hanViet": "Du",
+          "meaning": "bơi; dạo chơi; du ngoạn",
+          "audio": "/audio/hsk2/hsk2-192-word.mp3",
+          "example": {
+            "zh": "我们也游。",
+            "pinyin": "wǒ men yě yóu。",
+            "vi": "Chúng tôi cũng bơi lội.",
+            "audio": "/audio/hsk2/hsk2-192-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-193",
+          "hanzi": "有时",
+          "pinyin": "yǒu shí",
+          "hanViet": "Hữu Thời",
+          "meaning": "có lúc; đôi khi",
+          "audio": "/audio/hsk2/hsk2-193-word.mp3",
+          "example": {
+            "zh": "我有时看电影。",
+            "pinyin": "wǒ yǒu shí kàn diàn yǐng。",
+            "vi": "Thỉnh thoảng tôi xem phim.",
+            "audio": "/audio/hsk2/hsk2-193-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-194",
+          "hanzi": "右",
+          "pinyin": "yòu",
+          "hanViet": "Hữu",
+          "meaning": "bên phải",
+          "audio": "/audio/hsk2/hsk2-194-word.mp3",
+          "example": {
+            "zh": "右边",
+            "pinyin": "yòu biān",
+            "vi": "bên phải",
+            "audio": "/audio/hsk2/hsk2-194-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-195",
+          "hanzi": "右边",
+          "pinyin": "yòu bian",
+          "hanViet": "Hữu Biên",
+          "meaning": "bên phải",
+          "audio": "/audio/hsk2/hsk2-195-word.mp3",
+          "example": {
+            "zh": "学校在右边。",
+            "pinyin": "xué xiào zài yòu bian。",
+            "vi": "Trường học ở bên phải.",
+            "audio": "/audio/hsk2/hsk2-195-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-196",
+          "hanzi": "正",
+          "pinyin": "zhèng",
+          "hanViet": "Chính",
+          "meaning": "đang (làm gì)",
+          "audio": "/audio/hsk2/hsk2-196-word.mp3",
+          "example": {
+            "zh": "我正要出去。",
+            "pinyin": "wǒ zhèng yào chū qù。",
+            "vi": "Tôi đang định ra ngoài.",
+            "audio": "/audio/hsk2/hsk2-196-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-197",
+          "hanzi": "走路",
+          "pinyin": "zǒu lù",
+          "hanViet": "Tẩu Lộ",
+          "meaning": "đi đường; đi bộ",
+          "audio": "/audio/hsk2/hsk2-197-word.mp3",
+          "example": {
+            "zh": "孩子刚学会走路。",
+            "pinyin": "hái zi gāng xué huì zǒu lù。",
+            "vi": "Đứa trẻ vừa học đi.",
+            "audio": "/audio/hsk2/hsk2-197-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-198",
+          "hanzi": "足球",
+          "pinyin": "zú qiú",
+          "hanViet": "Túc Cầu",
+          "meaning": "bóng đá",
+          "audio": "/audio/hsk2/hsk2-198-word.mp3",
+          "example": {
+            "zh": "我看到了足球。",
+            "pinyin": "wǒ kàn dào le zú qiú。",
+            "vi": "Tôi đã nhìn thấy bóng đá.",
+            "audio": "/audio/hsk2/hsk2-198-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-199",
+          "hanzi": "左",
+          "pinyin": "zuǒ",
+          "hanViet": "Tả",
+          "meaning": "trái",
+          "audio": "/audio/hsk2/hsk2-199-word.mp3",
+          "example": {
+            "zh": "学校在左。",
+            "pinyin": "xué xiào zài zuǒ。",
+            "vi": "Trường học ở trái.",
+            "audio": "/audio/hsk2/hsk2-199-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk2-200",
+          "hanzi": "左边",
+          "pinyin": "zuǒ bian",
+          "hanViet": "Tả Biên",
+          "meaning": "bên trái",
+          "audio": "/audio/hsk2/hsk2-200-word.mp3",
+          "example": {
+            "zh": "学校在左边。",
+            "pinyin": "xué xiào zài zuǒ bian。",
+            "vi": "Trường học ở bên trái.",
+            "audio": "/audio/hsk2/hsk2-200-ex.mp3"
+          }
+        }
+      ]
+    }
+  ]
 }
