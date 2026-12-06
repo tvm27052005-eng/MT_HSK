@@ -1,0 +1,60 @@
+:root {
+  /* Bảng màu thư phòng Hán học (đồng bộ với DESIGN.md) */
+  --color-paper: #faf6ee;
+  --color-paper-subtle: #f2ead9;
+  --color-surface: #fffdf8;
+  --color-ink: #1e1714;
+  --color-ink-muted: #5b4b43;
+
+  --color-cinnabar: #a8241c;
+  --color-cinnabar-deep: #841913;
+  --color-cinnabar-tint: #f6e6e2;
+
+  --color-gold: #c7932e;
+  --color-gold-text: #78510b;
+  --color-gold-tint: #f7efe0;
+
+  --color-border: #decdb2;
+  --color-border-strong: #c7ad85;
+
+  /* Kiểu chữ */
+  --font-display: 'Noto Serif', 'Noto Serif SC', Georgia, 'Times New Roman', serif;
+  --font-body: 'Be Vietnam Pro', 'Noto Sans SC', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Thang cỡ chữ */
+  --text-display: 2.375rem;
+  --text-headline: 1.625rem;
+  --text-title: 1.125rem;
+  --text-body: 0.96875rem;
+  --text-label: 0.875rem;
+  --text-caption: 0.8125rem;
+
+  /* Khoảng cách theo bội 8px */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Bo góc */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  /* Độ sâu mềm ấm */
+  --shadow-hover: 0 10px 24px -10px rgba(48, 28, 18, 0.14);
+  --shadow-soft: 0 4px 12px -6px rgba(48, 28, 18, 0.08);
+
+  /* Chuyển động */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 160ms;
+  --duration-base: 240ms;
+
+  /* Bố cục máy tính 1366x768 */
+  --container-max: 1180px;
+  --header-height: 70px;
+}

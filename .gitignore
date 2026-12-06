@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.local
+.DS_Store
+Thumbs.db
+
+# Dữ liệu nguồn lớn (>100MB, chỉ dùng nội bộ) và repo tham khảo ngoài dự án
+hsk_source/
+hsk_flashcard/
+repo_design/
+
