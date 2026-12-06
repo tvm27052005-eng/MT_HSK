@@ -5,6 +5,7 @@ import './styles/layout.css';
 import { icons } from './icons.js';
 import { createRouter } from './router.js';
 import { stopAudio } from './audio/player.js';
+import { sendChatMessage } from './chat/chatClient.js';
 import {
   extractHanziChars,
   findWordEntry,
@@ -47,6 +48,16 @@ const uiState = {
   activeWritingKey: null,
   writingCharIndex: 0,
   cleanupViewEvents: null,
+  chat: {
+    scenarioId: 'restaurant',
+    isLoading: false,
+    error: '',
+    draft: '',
+    histories: {
+      qa: [],
+      roleplay: [],
+    },
+  },
 };
 
 function renderShell() {
@@ -285,7 +296,14 @@ function renderCurrentView(route, options = {}) {
       break;
     }
     case 'chat':
-      html = renderChatView(uiState.chatMode);
+      html = renderChatView({
+        mode: uiState.chatMode,
+        scenarioId: uiState.chat.scenarioId,
+        messages: uiState.chat.histories[uiState.chatMode],
+        isLoading: uiState.chat.isLoading,
+        error: uiState.chat.error,
+        draft: uiState.chat.draft,
+      });
       pageTitle = 'MT HSK — Trợ lý AI tiếng Trung';
       break;
     default:
@@ -384,14 +402,102 @@ function renderCurrentView(route, options = {}) {
       },
     });
   } else if (route.name === 'chat') {
-    bindChatViewEvents(mainEl, (nextMode) => {
-      if (nextMode !== uiState.chatMode) {
-        uiState.chatMode = nextMode;
-        renderCurrentView(route, {
+    const rerenderChat = (focusSelector = null) => {
+      if (uiState.currentRoute?.name === 'chat') {
+        renderCurrentView(uiState.currentRoute, {
           animate: false,
-          restoreFocusSelector: `[data-chat-mode="${nextMode}"]`,
+          restoreFocusSelector: focusSelector,
         });
       }
+    };
+
+    const runChatRequest = async ({ message = '', startScenario = false } = {}) => {
+      if (uiState.chat.isLoading) {
+        return;
+      }
+
+      const activeMode = uiState.chatMode;
+      const activeScenarioId = uiState.chat.scenarioId;
+      const targetHistory = uiState.chat.histories[activeMode];
+      const historySnapshot = targetHistory.map((item) => ({ ...item }));
+
+      if (message) {
+        targetHistory.push({ role: 'user', text: message });
+        uiState.chat.draft = '';
+      }
+
+      uiState.chat.isLoading = true;
+      uiState.chat.error = '';
+      rerenderChat();
+
+      try {
+        const result = await sendChatMessage({
+          mode: activeMode,
+          scenarioId: activeScenarioId,
+          message,
+          history: historySnapshot,
+          startScenario,
+        });
+        targetHistory.push({ role: 'assistant', text: result.reply });
+      } catch (err) {
+        uiState.chat.error =
+          err?.message || 'Hiện chưa thể kết nối trợ lý AI. Bạn vui lòng thử lại.';
+      } finally {
+        uiState.chat.isLoading = false;
+        rerenderChat('[data-chat-input]');
+      }
+    };
+
+    bindChatViewEvents(mainEl, {
+      onModeChange(nextMode) {
+        if (uiState.chat.isLoading || nextMode === uiState.chatMode) {
+          return;
+        }
+        uiState.chatMode = nextMode;
+        uiState.chat.error = '';
+        rerenderChat(`[data-chat-mode="${nextMode}"]`);
+      },
+      onScenarioChange(nextScenarioId) {
+        if (uiState.chat.isLoading || nextScenarioId === uiState.chat.scenarioId) {
+          return;
+        }
+        uiState.chat.scenarioId = nextScenarioId;
+        uiState.chat.histories.roleplay = [];
+        uiState.chat.error = '';
+        uiState.chat.draft = '';
+        rerenderChat(`[data-scenario-id="${nextScenarioId}"]`);
+      },
+      onStartRoleplay() {
+        runChatRequest({ startScenario: true });
+      },
+      onSuggestionClick(question) {
+        runChatRequest({ message: question });
+      },
+      onReset() {
+        if (uiState.chat.isLoading) {
+          return;
+        }
+        uiState.chat.histories[uiState.chatMode] = [];
+        uiState.chat.error = '';
+        uiState.chat.draft = '';
+        rerenderChat('[data-chat-input]');
+      },
+      onDismissError() {
+        uiState.chat.error = '';
+        rerenderChat('[data-chat-input]');
+      },
+      onDraftChange(value) {
+        uiState.chat.draft = value;
+      },
+      onSubmit(rawText) {
+        const trimmed = String(rawText || '').trim();
+        if (!trimmed) {
+          uiState.chat.error = 'Vui lòng nhập nội dung câu hỏi hoặc lời thoại trước khi gửi.';
+          rerenderChat('[data-chat-input]');
+          return;
+        }
+        runChatRequest({ message: trimmed });
+      },
     });
   }
 }
