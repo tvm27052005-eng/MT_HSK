@@ -7,14 +7,14 @@ Website giúp học sinh/sinh viên Việt Nam ôn thi HSK 1–3 (chuẩn 3.0) q
 Học sinh/sinh viên Việt Nam ôn thi chứng chỉ HSK, học chủ yếu trên **máy tính**. Website chỉ dùng nội bộ cho một nhóm nhỏ hoặc một lớp. Số người dùng: [CHƯA RÕ].
 
 **3. Việc chính (3)**
-1. **Học từ vựng HSK 1–3 (chuẩn HSK 3.0 – 1.000 từ):** trích xuất từ bộ thẻ `HSK_1-9_30_for_Vietnamsese.apkg`, chia thành các bài 20 từ gồm chữ Hán, pinyin, âm Hán Việt, nghĩa tiếng Việt và câu ví dụ. Xem được 2 kiểu: **bảng từ** và **flashcard** (lật thẻ).
+1. **Học từ vựng HSK 1–3 (chuẩn HSK 3.0 – 1.000 từ):** trích xuất từ bộ thẻ `HSK_1-9_30_for_Vietnamsese.apkg`, chia thành các bài 20 từ gồm chữ Hán, pinyin, âm Hán Việt, nghĩa tiếng Việt, câu ví dụ và **âm thanh phát âm MP3** (từ vựng + câu ví dụ chính, dự phòng Web Speech API). Xem được 2 kiểu: **bảng từ** và **flashcard** (lật thẻ).
 2. **Luyện viết:** tô theo chữ mờ bằng chuột.
 3. **Chatbot AI (Gemini):** giải thích từ/ngữ pháp bằng tiếng Việt và đóng vai hội thoại bằng chữ.
 
 **4. KHÔNG làm trong bản đầu**
 - Đăng nhập, đồng bộ nhiều thiết bị, thanh toán, thu thập dữ liệu cá nhân
 - Cấp HSK 4–9 (trong `.apkg` đã có sẵn nhưng để dành sau khi bản đầu chạy ổn)
-- Giải nén ~16.900 file âm thanh MP3 (~200 MB) từ `.apkg`, luyện nói/phát âm, thi thử
+- Giải nén ~12.967 file âm thanh MP3 của HSK 4–9 (~142 MB), thu âm micro / chấm luyện nói, thi thử
 - Chấm đúng/sai từng nét khi viết tự do
 - Flashcard lặp lại ngắt quãng (SRS), thống kê số từ đã nhớ
 - Chatbot sửa câu, gợi ý bài học, yếu tố game · Tối ưu riêng cho điện thoại
@@ -34,7 +34,7 @@ Mang nét văn hóa Trung Hoa: tông đỏ và vàng, có họa tiết truyền 
 - **Backend:** **Express (Node.js)** cung cấp API `/api/chat` gọi Gemini qua SDK `@google/genai`. Không cần database.
 - **Chạy và deploy:** trên máy, Vite proxy `/api` sang Express. Khi deploy lên **Render (Free Web Service)**, Vite build ra `dist/`, một tiến trình Express duy nhất vừa phục vụ `dist/` vừa chạy `/api/chat`.
 - **Gemini API gói miễn phí:** có giới hạn lượt gọi; API key chỉ đặt trong biến môi trường của Render, không lộ ra trình duyệt.
-- **Nội dung:** viết script đọc SQLite (`collection.anki21`) trong `hsk_source/HSK_1-9_30_for_Vietnamsese.apkg` để xuất JSON tĩnh cho HSK 1 (300 từ), HSK 2 (200 từ), HSK 3 (500 từ); giải mã ký tự HTML (`&#x27;`). Bỏ qua thư mục PDF `hsk_source/HSK3/` còn sót.
+- **Nội dung:** viết script đọc SQLite (`collection.anki21`) trong `hsk_source/HSK_1-9_30_for_Vietnamsese.apkg` để xuất JSON tĩnh và trích riêng ~1.994 file MP3 phát âm (từ vựng + câu ví dụ chính, ~22 MB) cho HSK 1 (300 từ), HSK 2 (200 từ), HSK 3 (500 từ); giải mã ký tự HTML (`&#x27;`). Bỏ qua thư mục PDF `hsk_source/HSK3/` còn sót.
 - **Giấy phép dữ liệu:** trường nguồn trong `.apkg` ghi nhận CC-CEDICT & CVDICT (CC BY-SA 4.0) nên chân trang cần ghi nguồn kèm link giấy phép. Quyền phân phối bộ thẻ gốc: [CHƯA RÕ — chỉ dùng nội bộ].
 - **Tham khảo `hsk_flashcard/` (MIT):** học cách trình bày thẻ chữ và chia JSON theo bài.
 - Tiến độ lưu bằng `localStorage` · Hạn hoàn thành: không đặt

@@ -30,37 +30,72 @@ export const HSK_LEVELS = [
 export function parseRoute(hash = window.location.hash) {
   const cleaned = hash.replace(/^#/, '').trim() || '/';
   const normalized = cleaned.startsWith('/') ? cleaned : `/${cleaned}`;
+  const queryIdx = normalized.indexOf('?');
+  const pathOnly = queryIdx >= 0 ? normalized.slice(0, queryIdx) : normalized;
+  const queryString = queryIdx >= 0 ? normalized.slice(queryIdx + 1) : '';
 
-  if (normalized === '/' || normalized === '/trang-chu') {
+  if (pathOnly === '/' || pathOnly === '/trang-chu') {
     return { name: 'home', path: '/', params: {} };
   }
 
-  const levelMatch = normalized.match(/^\/cap\/([1-3])$/);
+  const levelMatch = pathOnly.match(/^\/cap\/([1-3])$/);
   if (levelMatch) {
     return {
       name: 'lessons',
-      path: normalized,
+      path: pathOnly,
       params: { level: Number(levelMatch[1]) },
     };
   }
 
-  if (normalized === '/cap') {
+  if (pathOnly === '/cap') {
     return { name: 'lessons', path: '/cap/1', params: { level: 1 } };
   }
 
-  if (normalized === '/bai-hoc') {
+  if (pathOnly === '/bai-hoc') {
     return { name: 'lesson', path: '/bai-hoc', params: {} };
   }
 
-  if (normalized === '/luyen-viet') {
-    return { name: 'writing', path: '/luyen-viet', params: {} };
+  const lessonMatch = pathOnly.match(/^\/bai-hoc\/([1-3])\/([1-9][0-9]*)$/);
+  if (lessonMatch) {
+    const level = Number(lessonMatch[1]);
+    const lesson = Number(lessonMatch[2]);
+    const levelInfo = HSK_LEVELS.find((item) => item.id === level);
+    if (levelInfo && lesson >= 1 && lesson <= levelInfo.lessons) {
+      return {
+        name: 'lesson',
+        path: pathOnly,
+        params: { level, lesson },
+      };
+    }
   }
 
-  if (normalized === '/chatbot') {
+  if (pathOnly === '/luyen-viet') {
+    const params = {};
+    if (queryString) {
+      const search = new URLSearchParams(queryString);
+      const word = (search.get('word') || '').trim();
+      const level = Number(search.get('level'));
+      const lesson = Number(search.get('lesson'));
+      const levelInfo = HSK_LEVELS.find((item) => item.id === level);
+
+      if (word) {
+        params.word = word;
+      }
+      if (levelInfo) {
+        params.level = level;
+        if (Number.isInteger(lesson) && lesson >= 1 && lesson <= levelInfo.lessons) {
+          params.lesson = lesson;
+        }
+      }
+    }
+    return { name: 'writing', path: '/luyen-viet', params };
+  }
+
+  if (pathOnly === '/chatbot') {
     return { name: 'chat', path: '/chatbot', params: {} };
   }
 
-  return { name: 'not-found', path: normalized, params: {} };
+  return { name: 'not-found', path: pathOnly, params: {} };
 }
 
 export function createRouter(onRouteChange) {

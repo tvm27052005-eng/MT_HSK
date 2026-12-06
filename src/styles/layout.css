@@ -118,6 +118,13 @@
   height: 28px;
 }
 
+.icon-xs {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  display: inline-block;
+}
+
 /* Nội dung chính */
 .main-content {
   flex: 1;
@@ -385,6 +392,11 @@
   opacity: 0.72;
 }
 
+.btn-sm {
+  padding: 7px 14px;
+  font-size: var(--text-caption);
+}
+
 .btn-row {
   display: flex;
   flex-wrap: wrap;
@@ -473,29 +485,38 @@
   gap: var(--space-2);
 }
 
-/* Khung giữ chỗ đặc thù cho Luyện viết (ô điền tự) */
+/* Khung Luyện viết tô chữ mờ (một bề mặt thống nhất, ô điền tự 300x300) */
 .writing-studio {
-  margin-top: var(--space-6);
-  padding: var(--space-8);
+  margin-top: var(--space-5);
+  padding: var(--space-6) var(--space-8);
   background-color: var(--color-surface);
   border: 1px solid var(--color-border);
   border-radius: var(--radius-md);
   display: grid;
-  grid-template-columns: 280px minmax(0, 1fr);
+  grid-template-columns: 300px minmax(0, 1fr);
   gap: var(--space-8);
-  align-items: center;
+  align-items: start;
 }
 
-.tianzige-placeholder {
-  width: 280px;
-  height: 280px;
+.writing-board-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.tianzige-board {
+  width: 300px;
+  height: 300px;
   background-color: var(--color-paper);
   border: 2px solid var(--color-cinnabar);
   border-radius: var(--radius-sm);
   position: relative;
+  overflow: hidden;
   display: flex;
   align-items: center;
   justify-content: center;
+  user-select: none;
 }
 
 .tianzige-svg {
@@ -503,15 +524,59 @@
   inset: 0;
   width: 100%;
   height: 100%;
+  z-index: 1;
   pointer-events: none;
 }
 
-.tianzige-ghost-char {
+.hanzi-outline-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hanzi-outline-layer svg {
+  display: block;
+}
+
+.hanzi-fallback-ghost {
+  position: absolute;
+  z-index: 2;
   font-family: var(--font-display);
-  font-size: 9rem;
+  font-size: 10.5rem;
   line-height: 1;
-  color: rgba(91, 75, 67, 0.16);
+  color: rgba(91, 75, 67, 0.22);
+  pointer-events: none;
   user-select: none;
+}
+
+.writing-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 3;
+  cursor: crosshair;
+  touch-action: none;
+}
+
+.writing-board-actions {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+}
+
+.writing-status-note {
+  min-height: 18px;
+  font-size: var(--text-caption);
+  color: var(--color-ink-muted);
+  text-align: center;
 }
 
 .writing-info {
@@ -519,6 +584,194 @@
   flex-direction: column;
   align-items: flex-start;
   gap: var(--space-4);
+  min-width: 0;
+}
+
+.writing-word-head {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.writing-word-hanzi {
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--color-ink);
+}
+
+.writing-word-pinyin {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-cinnabar-deep);
+}
+
+.writing-word-hanviet {
+  font-size: var(--text-label);
+  font-weight: 600;
+  color: var(--color-gold-text);
+}
+
+.writing-word-meaning {
+  font-size: 1.0625rem;
+  font-weight: 500;
+  color: var(--color-ink);
+  line-height: 1.5;
+}
+
+.writing-char-picker {
+  width: 100%;
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.writing-picker-label,
+.writing-single-label {
+  font-size: var(--text-label);
+  color: var(--color-ink-muted);
+}
+
+.writing-single-label strong {
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+}
+
+.writing-char-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.writing-char-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-strong);
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  transition:
+    background-color var(--duration-fast) var(--ease-out-expo),
+    border-color var(--duration-fast) var(--ease-out-expo),
+    color var(--duration-fast) var(--ease-out-expo);
+}
+
+.writing-char-tab:hover {
+  background-color: var(--color-gold-tint);
+  border-color: var(--color-cinnabar);
+}
+
+.writing-char-tab[aria-pressed='true'] {
+  background-color: var(--color-cinnabar-tint);
+  border-color: var(--color-cinnabar);
+  color: var(--color-cinnabar-deep);
+}
+
+.writing-char-tab-num {
+  font-size: var(--text-caption);
+  font-weight: 600;
+  color: var(--color-gold-text);
+}
+
+.writing-char-tab[aria-pressed='true'] .writing-char-tab-num {
+  color: var(--color-cinnabar-deep);
+}
+
+.writing-char-tab-hanzi {
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.writing-guide {
+  width: 100%;
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+}
+
+.writing-guide-text {
+  font-size: var(--text-label);
+  color: var(--color-ink-muted);
+  line-height: 1.6;
+}
+
+.writing-guide-text strong {
+  color: var(--color-ink);
+}
+
+/* Dải chọn nhanh từ trong cùng bài (phẳng trên nền giấy, không lồng thẻ) */
+.writing-quick-section {
+  margin-top: var(--space-6);
+}
+
+.writing-quick-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-3);
+}
+
+.writing-quick-title {
+  font-family: var(--font-body);
+  font-size: var(--text-title);
+  font-weight: 600;
+}
+
+.writing-word-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.writing-word-chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--space-2);
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+  text-decoration: none;
+  transition:
+    background-color var(--duration-fast) var(--ease-out-expo),
+    border-color var(--duration-fast) var(--ease-out-expo);
+}
+
+.writing-word-chip:hover {
+  background-color: var(--color-gold-tint);
+  border-color: var(--color-cinnabar);
+  color: var(--color-ink);
+}
+
+.writing-word-chip[aria-current='true'] {
+  background-color: var(--color-cinnabar-tint);
+  border-color: var(--color-cinnabar);
+  color: var(--color-cinnabar-deep);
+}
+
+.writing-chip-hanzi {
+  font-family: var(--font-display);
+  font-size: 1.0625rem;
+  font-weight: 700;
+}
+
+.writing-chip-pinyin {
+  font-size: var(--text-caption);
+  color: var(--color-ink-muted);
+}
+
+.writing-word-chip[aria-current='true'] .writing-chip-pinyin {
+  color: var(--color-cinnabar-deep);
 }
 
 /* Trạng thái rỗng cho Flashcard (một bề mặt duy nhất, không thẻ lồng thẻ) */
@@ -548,6 +801,606 @@
   font-size: var(--text-label);
   font-weight: 600;
   color: var(--color-gold-text);
+}
+
+/* Dải thông báo phẳng (không thẻ lồng thẻ) */
+.status-strip {
+  margin-top: var(--space-5);
+  padding: var(--space-3) var(--space-5);
+  background-color: var(--color-paper-subtle);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.status-strip-text {
+  max-width: none;
+  font-size: var(--text-label);
+  color: var(--color-ink-muted);
+  line-height: 1.55;
+}
+
+.status-strip-text strong {
+  color: var(--color-ink);
+  font-weight: 600;
+}
+
+/* Mục lục Danh sách bài (một bề mặt thống nhất, tách dòng bằng đường chỉ) */
+.lesson-ledger {
+  margin-top: var(--space-5);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.lesson-ledger-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.lesson-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-6);
+  padding: var(--space-4) var(--space-6);
+  border-bottom: 1px solid var(--color-border);
+  transition: background-color var(--duration-fast) var(--ease-out-expo);
+}
+
+.lesson-row:last-child {
+  border-bottom: none;
+}
+
+.lesson-row:hover {
+  background-color: var(--color-gold-tint);
+}
+
+.lesson-row.is-learned {
+  background-color: rgba(246, 230, 226, 0.34);
+}
+
+.lesson-row.is-learned:hover {
+  background-color: var(--color-cinnabar-tint);
+}
+
+.lesson-row-main {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+.lesson-index {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-paper-subtle);
+  border: 1px solid var(--color-border);
+  color: var(--color-gold-text);
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lesson-row.is-learned .lesson-index {
+  background-color: var(--color-cinnabar-tint);
+  border-color: rgba(168, 36, 28, 0.32);
+  color: var(--color-cinnabar-deep);
+}
+
+.lesson-row-info {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.lesson-row-title-line {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.lesson-title-link {
+  font-size: var(--text-title);
+  font-weight: 600;
+  color: var(--color-ink);
+  text-decoration: none;
+}
+
+.lesson-title-link:hover {
+  color: var(--color-cinnabar-deep);
+  text-decoration: underline;
+}
+
+.lesson-range {
+  font-size: var(--text-caption);
+  color: var(--color-ink-muted);
+  font-weight: 500;
+}
+
+.lesson-ready-tag {
+  font-size: var(--text-caption);
+  font-weight: 600;
+  color: var(--color-gold-text);
+}
+
+.lesson-row-preview {
+  font-size: var(--text-label);
+  line-height: 1.45;
+}
+
+.lesson-preview-hanzi {
+  color: var(--color-ink-muted);
+  letter-spacing: 0.02em;
+}
+
+.lesson-preview-pending {
+  font-size: var(--text-caption);
+  color: var(--color-ink-muted);
+}
+
+.lesson-row-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-shrink: 0;
+}
+
+/* Nút bật/tắt "Đã học" (lưu localStorage) */
+.learned-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 7px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-strong);
+  background-color: var(--color-surface);
+  color: var(--color-ink-muted);
+  font-size: var(--text-caption);
+  font-weight: 600;
+  white-space: nowrap;
+  transition:
+    background-color var(--duration-fast) var(--ease-out-expo),
+    border-color var(--duration-fast) var(--ease-out-expo),
+    color var(--duration-fast) var(--ease-out-expo);
+}
+
+.learned-toggle:hover {
+  border-color: var(--color-cinnabar);
+  color: var(--color-ink);
+  background-color: var(--color-gold-tint);
+}
+
+.learned-toggle[aria-pressed='true'] {
+  background-color: var(--color-cinnabar-tint);
+  border-color: rgba(168, 36, 28, 0.45);
+  color: var(--color-cinnabar-deep);
+}
+
+.learned-toggle[aria-pressed='true']:hover {
+  background-color: #f0d7d1;
+  border-color: var(--color-cinnabar-deep);
+}
+
+.learned-check-box {
+  width: 18px;
+  height: 18px;
+  border-radius: 3px;
+  border: 1.5px solid var(--color-border-strong);
+  background-color: var(--color-paper);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-surface);
+  flex-shrink: 0;
+}
+
+.learned-toggle[aria-pressed='true'] .learned-check-box {
+  background-color: var(--color-cinnabar);
+  border-color: var(--color-cinnabar);
+  color: var(--color-surface);
+}
+
+/* Thanh điều hướng phụ trong Trang bài học */
+.lesson-toolbar {
+  margin-top: var(--space-4);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.lesson-toolbar-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+/* Chế độ Bảng từ (một bề mặt bảng duy nhất) */
+.vocab-table-surface {
+  margin-top: var(--space-5);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.vocab-table-scroll {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.vocab-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: var(--text-body);
+}
+
+.vocab-table thead th {
+  padding: 13px 16px;
+  background-color: var(--color-paper-subtle);
+  border-bottom: 1px solid var(--color-border-strong);
+  color: var(--color-ink);
+  font-size: var(--text-label);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.vocab-table tbody td {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: top;
+  line-height: 1.55;
+}
+
+.vocab-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.vocab-table tbody tr:hover {
+  background-color: rgba(247, 239, 224, 0.55);
+}
+
+.vocab-col-index {
+  width: 48px;
+  color: var(--color-ink-muted);
+  font-size: var(--text-label);
+  font-weight: 500;
+}
+
+.vocab-col-hanzi {
+  width: 148px;
+  white-space: nowrap;
+}
+
+.vocab-hanzi-cell {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.vocab-hanzi-text {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  line-height: 1.3;
+}
+
+/* Nút nghe phát âm gọn gàng đúng chuẩn Craft Floor */
+.audio-icon-btn {
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-paper);
+  color: var(--color-cinnabar);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    background-color var(--duration-fast) var(--ease-out-expo),
+    border-color var(--duration-fast) var(--ease-out-expo),
+    color var(--duration-fast) var(--ease-out-expo);
+}
+
+.audio-icon-btn-sm {
+  width: 26px;
+  height: 26px;
+}
+
+.audio-icon-btn:hover {
+  background-color: var(--color-cinnabar-tint);
+  border-color: var(--color-cinnabar);
+  color: var(--color-cinnabar-deep);
+}
+
+.audio-icon-btn.is-playing,
+.audio-action-btn.is-playing {
+  background-color: var(--color-cinnabar);
+  border-color: var(--color-cinnabar);
+  color: var(--color-surface);
+}
+
+.audio-feedback {
+  margin-top: var(--space-3);
+  max-width: none;
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(168, 36, 28, 0.35);
+  background-color: var(--color-cinnabar-tint);
+  color: var(--color-cinnabar-deep);
+  font-size: var(--text-caption);
+  font-weight: 500;
+}
+
+.table-example-head {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.vocab-col-pinyin {
+  width: 138px;
+  color: var(--color-cinnabar-deep);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.vocab-col-hanviet {
+  width: 136px;
+  color: var(--color-gold-text);
+  font-weight: 500;
+}
+
+.vocab-col-meaning {
+  width: 220px;
+  color: var(--color-ink);
+}
+
+.vocab-col-example {
+  min-width: 230px;
+}
+
+.vocab-col-write {
+  width: 126px;
+  white-space: nowrap;
+}
+
+.write-link-btn {
+  padding: 6px 11px;
+}
+
+.table-example-zh {
+  display: block;
+  color: var(--color-ink);
+  font-weight: 500;
+}
+
+.table-example-pinyin {
+  display: block;
+  margin-top: 2px;
+  font-size: var(--text-caption);
+  color: var(--color-ink-muted);
+}
+
+.table-example-vi {
+  display: block;
+  margin-top: 2px;
+  font-size: var(--text-label);
+  color: var(--color-ink-muted);
+}
+
+/* Chế độ Flashcard (thẻ đơn trên nền giấy, vừa màn hình 1366x768) */
+.flashcard-workspace {
+  margin-top: var(--space-5);
+  max-width: 760px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.flashcard-meta-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.flashcard-counter {
+  font-size: var(--text-label);
+  font-weight: 700;
+  color: var(--color-cinnabar-deep);
+}
+
+.flashcard-audio-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.flashcard-shortcut-note {
+  margin: 0 auto;
+  text-align: center;
+  font-size: var(--text-caption);
+  color: var(--color-ink-muted);
+}
+
+.flashcard-card {
+  width: 100%;
+  min-height: 316px;
+  padding: var(--space-6) var(--space-8);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-soft);
+  color: var(--color-ink);
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-5);
+  transition:
+    border-color var(--duration-fast) var(--ease-out-expo),
+    box-shadow var(--duration-fast) var(--ease-out-expo),
+    background-color var(--duration-fast) var(--ease-out-expo);
+}
+
+.flashcard-card:hover {
+  border-color: var(--color-cinnabar);
+  box-shadow: var(--shadow-hover);
+}
+
+.flashcard-card.is-flipped {
+  border-color: rgba(168, 36, 28, 0.45);
+}
+
+.flashcard-face-header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  font-size: var(--text-caption);
+  font-weight: 600;
+  color: var(--color-gold-text);
+}
+
+.flashcard-face-num {
+  color: var(--color-ink-muted);
+}
+
+.flashcard-front-body {
+  width: 100%;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-4) 0;
+}
+
+.flashcard-hanzi {
+  font-family: var(--font-display);
+  font-size: 4.75rem;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--color-ink);
+  text-align: center;
+}
+
+.flashcard-back-body {
+  width: 100%;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.flashcard-back-top {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.flashcard-back-hanzi {
+  font-family: var(--font-display);
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--color-ink);
+}
+
+.flashcard-back-phonetics {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.flashcard-back-pinyin {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-cinnabar-deep);
+}
+
+.flashcard-back-hanviet {
+  font-size: var(--text-label);
+  font-weight: 600;
+  color: var(--color-gold-text);
+}
+
+.flashcard-back-meaning {
+  font-size: 1.1875rem;
+  font-weight: 600;
+  color: var(--color-ink);
+  line-height: 1.45;
+}
+
+.flashcard-back-example {
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.flashcard-example-label {
+  font-size: var(--text-caption);
+  font-weight: 600;
+  color: var(--color-gold-text);
+}
+
+.card-example-zh {
+  font-size: 1.03125rem;
+  font-weight: 500;
+  color: var(--color-ink);
+}
+
+.card-example-pinyin {
+  font-size: var(--text-caption);
+  color: var(--color-ink-muted);
+}
+
+.card-example-vi {
+  font-size: var(--text-label);
+  color: var(--color-ink-muted);
+}
+
+.flashcard-face-footer {
+  width: 100%;
+  text-align: center;
+  font-size: var(--text-caption);
+  color: var(--color-ink-muted);
+}
+
+.flashcard-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
 }
 
 /* Chân trang */
@@ -612,5 +1465,24 @@
   .page-head {
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  .status-strip,
+  .lesson-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .lesson-row-actions {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .flashcard-card {
+    padding: var(--space-5);
+  }
+
+  .flashcard-hanzi {
+    font-size: 3.5rem;
   }
 }

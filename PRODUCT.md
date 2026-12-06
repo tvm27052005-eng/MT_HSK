@@ -34,10 +34,10 @@ Thành công của bản đầu được đo bằng khả năng hoàn thành tr�
 ## Capabilities and Constraints
 
 - **3 việc chính trong bản đầu:**
-  1. Học từ vựng HSK 1–3 chuẩn 3.0 theo 2 chế độ: Bảng từ và Flashcard (lật thẻ, Trước/Sau).
+  1. Học từ vựng HSK 1–3 chuẩn 3.0 theo 2 chế độ: Bảng từ và Flashcard (lật thẻ, Trước/Sau) kèm nút nghe phát âm MP3 cho từ vựng và câu ví dụ (dự phòng Web Speech API).
   2. Luyện viết chữ Hán dạng tô theo chữ mờ bằng chuột, có nút "Viết lại".
   3. Chatbot AI (Gemini) với 2 chế độ: Hỏi đáp tiếng Việt (kèm ví dụ tiếng Trung) và Đóng vai hội thoại (tiếng Trung kèm pinyin).
-- **Ngoài phạm vi bản đầu (KHÔNG làm):** đăng nhập, thanh toán, thu thập dữ liệu cá nhân, HSK 4–9, file âm thanh MP3 từ `.apkg`, luyện nói/phát âm, thi thử, chấm đúng/sai từng nét viết tự do, SRS (lặp lại ngắt quãng), thống kê số từ đã nhớ, sửa câu/gợi ý bài học, yếu tố game, tối ưu riêng cho điện thoại.
+- **Ngoài phạm vi bản đầu (KHÔNG làm):** đăng nhập, thanh toán, thu thập dữ liệu cá nhân, HSK 4–9 (gồm cả MP3 HSK 4–9), luyện nói/thu âm micro, thi thử, chấm đúng/sai từng nét viết tự do, SRS (lặp lại ngắt quãng), thống kê số từ đã nhớ, sửa câu/gợi ý bài học, yếu tố game, tối ưu riêng cho điện thoại.
 - **Giấy phép dữ liệu:** chân trang phải giữ dòng ghi nguồn từ điển CC-CEDICT / CVDICT kèm đường dẫn giấy phép CC BY-SA 4.0 (`https://creativecommons.org/licenses/by-sa/4.0/`).
 - **Quyền phân phối bộ thẻ gốc `.apkg`:** `[CẦN ĐIỀN — chỉ dùng nội bộ]`.
 

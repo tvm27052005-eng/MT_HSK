@@ -54,4 +54,16 @@ export const icons = {
       '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M9 4v16"/>',
       cls
     ),
+  check: (cls) =>
+    svg('<path d="M5 12.5l4.5 4.5L19 7.5"/>', cls),
+  flip: (cls) =>
+    svg(
+      '<path d="M17 2l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/>',
+      cls
+    ),
+  volume: (cls) =>
+    svg(
+      '<path d="M11 5L6 9H3v6h3l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/>',
+      cls
+    ),
 };

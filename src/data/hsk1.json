@@ -1,0 +1,578 @@
+{
+  "level": 1,
+  "totalLessons": 15,
+  "lessons": [
+    {
+      "lesson": 1,
+      "title": "Bài 1",
+      "words": [
+        {
+          "id": "hsk1-001",
+          "hanzi": "爱",
+          "pinyin": "ài",
+          "hanViet": "Ái",
+          "meaning": "ái; yêu",
+          "audio": "/audio/hsk1/hsk1-001-word.mp3",
+          "example": {
+            "zh": "我爱我的家人。",
+            "pinyin": "wǒ ài wǒ de jiā rén。",
+            "vi": "Tôi yêu gia đình mình.",
+            "audio": "/audio/hsk1/hsk1-001-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-002",
+          "hanzi": "八",
+          "pinyin": "bā",
+          "hanViet": "Bát",
+          "meaning": "8",
+          "audio": "/audio/hsk1/hsk1-002-word.mp3",
+          "example": {
+            "zh": "这里有八个人。",
+            "pinyin": "zhè lǐ yǒu bā gè rén。",
+            "vi": "Ở đây có tám người.",
+            "audio": "/audio/hsk1/hsk1-002-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-003",
+          "hanzi": "爸爸",
+          "pinyin": "bà ba",
+          "hanViet": "Ba Ba",
+          "meaning": "(văn nói) bố (gọi tắt là 爸)",
+          "audio": "/audio/hsk1/hsk1-003-word.mp3",
+          "example": {
+            "zh": "这是我的爸爸。",
+            "pinyin": "zhè shì wǒ de bà ba。",
+            "vi": "Đây là bố (gọi tắt là 爸) của tôi.",
+            "audio": "/audio/hsk1/hsk1-003-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-004",
+          "hanzi": "杯子",
+          "pinyin": "bēi zi",
+          "hanViet": "Bôi Tử",
+          "meaning": "cốc; chén",
+          "audio": "/audio/hsk1/hsk1-004-word.mp3",
+          "example": {
+            "zh": "这是我的杯子。",
+            "pinyin": "zhè shì wǒ de bēi zi。",
+            "vi": "Đây là cốc của tôi.",
+            "audio": "/audio/hsk1/hsk1-004-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-005",
+          "hanzi": "本",
+          "pinyin": "běn",
+          "hanViet": "Bản",
+          "meaning": "cuốn (sách vở)",
+          "audio": "/audio/hsk1/hsk1-005-word.mp3",
+          "example": {
+            "zh": "我买了两本书。",
+            "pinyin": "wǒ mǎi liǎo liǎng běn shū。",
+            "vi": "Tôi mua hai cuốn sách.",
+            "audio": "/audio/hsk1/hsk1-005-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-006",
+          "hanzi": "不客气",
+          "pinyin": "bú kè qi",
+          "hanViet": "Bất Khách Khí",
+          "meaning": "đừng khách sáo",
+          "audio": "/audio/hsk1/hsk1-006-word.mp3",
+          "example": {
+            "zh": "不客气。",
+            "pinyin": "bú kè qi。",
+            "vi": "Không có gì.",
+            "audio": "/audio/hsk1/hsk1-006-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-007",
+          "hanzi": "不",
+          "pinyin": "bù",
+          "hanViet": "Bất",
+          "meaning": "không",
+          "audio": "/audio/hsk1/hsk1-007-word.mp3",
+          "example": {
+            "zh": "我不喝茶。",
+            "pinyin": "wǒ bù hē chá。",
+            "vi": "Tôi không uống trà.",
+            "audio": "/audio/hsk1/hsk1-007-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-008",
+          "hanzi": "菜",
+          "pinyin": "cài",
+          "hanViet": "Thái",
+          "meaning": "món ăn; đồ ăn",
+          "audio": "/audio/hsk1/hsk1-008-word.mp3",
+          "example": {
+            "zh": "这道菜很好吃。",
+            "pinyin": "zhè dào cài hěn hǎo chī。",
+            "vi": "Món này rất ngon.",
+            "audio": "/audio/hsk1/hsk1-008-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-009",
+          "hanzi": "茶",
+          "pinyin": "chá",
+          "hanViet": "Trà",
+          "meaning": "trà",
+          "audio": "/audio/hsk1/hsk1-009-word.mp3",
+          "example": {
+            "zh": "我喜欢喝茶。",
+            "pinyin": "wǒ xǐ huan hē chá。",
+            "vi": "uống trà",
+            "audio": "/audio/hsk1/hsk1-009-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-010",
+          "hanzi": "吃",
+          "pinyin": "chī",
+          "hanViet": "Ngật",
+          "meaning": "ăn",
+          "audio": "/audio/hsk1/hsk1-010-word.mp3",
+          "example": {
+            "zh": "我们一起吃晚饭吧。",
+            "pinyin": "wǒ men yī qǐ chī wǎn fàn ba。",
+            "vi": "Chúng ta cùng ăn tối nhé.",
+            "audio": "/audio/hsk1/hsk1-010-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-011",
+          "hanzi": "出租车",
+          "pinyin": "chū zū chē",
+          "hanViet": "xuất tô xa",
+          "meaning": "taxi",
+          "audio": "/audio/hsk1/hsk1-011-word.mp3",
+          "example": {
+            "zh": "我们坐出租车去机场。",
+            "pinyin": "Wǒmen zuò chūzūchē qù jīchǎng.",
+            "vi": "Chúng tôi đi taxi đến sân bay.",
+            "audio": "/audio/hsk1/hsk1-011-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-012",
+          "hanzi": "打电话",
+          "pinyin": "dǎ diàn huà",
+          "hanViet": "Đả Điện Thoại",
+          "meaning": "gọi điện thoại",
+          "audio": "/audio/hsk1/hsk1-012-word.mp3",
+          "example": {
+            "zh": "我给妈妈打电话。",
+            "pinyin": "wǒ gěi mā ma dǎ diàn huà。",
+            "vi": "Tôi gọi điện cho mẹ.",
+            "audio": "/audio/hsk1/hsk1-012-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-013",
+          "hanzi": "大",
+          "pinyin": "dà",
+          "hanViet": "Đại",
+          "meaning": "to lớn",
+          "audio": "/audio/hsk1/hsk1-013-word.mp3",
+          "example": {
+            "zh": "这个很大。",
+            "pinyin": "zhè ge hěn dà。",
+            "vi": "Cái này rất to lớn.",
+            "audio": "/audio/hsk1/hsk1-013-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-014",
+          "hanzi": "的",
+          "pinyin": "de",
+          "hanViet": "Đích",
+          "meaning": "của (biểu thị sở hữu)",
+          "audio": "/audio/hsk1/hsk1-014-word.mp3",
+          "example": {
+            "zh": "这是我的书。",
+            "pinyin": "zhè shì wǒ de shū。",
+            "vi": "Đây là sách của tôi.",
+            "audio": "/audio/hsk1/hsk1-014-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-015",
+          "hanzi": "点",
+          "pinyin": "diǎn",
+          "hanViet": "Điểm",
+          "meaning": "giờ; điểm; chấm; lấm tấm",
+          "audio": "/audio/hsk1/hsk1-015-word.mp3",
+          "example": {
+            "zh": "泥点儿",
+            "pinyin": "ní diǎn ér",
+            "vi": "lấm tấm bùn",
+            "audio": "/audio/hsk1/hsk1-015-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-016",
+          "hanzi": "电脑",
+          "pinyin": "diàn nǎo",
+          "hanViet": "Điện Não",
+          "meaning": "máy tính",
+          "audio": "/audio/hsk1/hsk1-016-word.mp3",
+          "example": {
+            "zh": "这是我的电脑。",
+            "pinyin": "zhè shì wǒ de diàn nǎo。",
+            "vi": "Đây là máy tính của tôi.",
+            "audio": "/audio/hsk1/hsk1-016-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-017",
+          "hanzi": "电视",
+          "pinyin": "diàn shì",
+          "hanViet": "Điện Thị",
+          "meaning": "TV",
+          "audio": "/audio/hsk1/hsk1-017-word.mp3",
+          "example": {
+            "zh": "这是我的电视。",
+            "pinyin": "zhè shì wǒ de diàn shì。",
+            "vi": "Đây là TV của tôi.",
+            "audio": "/audio/hsk1/hsk1-017-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-018",
+          "hanzi": "电影",
+          "pinyin": "diàn yǐng",
+          "hanViet": "Điện Ảnh",
+          "meaning": "phim điện ảnh",
+          "audio": "/audio/hsk1/hsk1-018-word.mp3",
+          "example": {
+            "zh": "这部电影很感人。",
+            "pinyin": "zhè bù diàn yǐng hěn gǎn rén。",
+            "vi": "Bộ phim này rất cảm động.",
+            "audio": "/audio/hsk1/hsk1-018-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-019",
+          "hanzi": "东西",
+          "pinyin": "dōng xi",
+          "hanViet": "Đông Tây",
+          "meaning": "đồ vật; thứ",
+          "audio": "/audio/hsk1/hsk1-019-word.mp3",
+          "example": {
+            "zh": "这是东西。",
+            "pinyin": "zhè shì dōng xi。",
+            "vi": "Đây là đồ vật.",
+            "audio": "/audio/hsk1/hsk1-019-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-020",
+          "hanzi": "都",
+          "pinyin": "dōu",
+          "hanViet": "Đô",
+          "meaning": "đều",
+          "audio": "/audio/hsk1/hsk1-020-word.mp3",
+          "example": {
+            "zh": "我们都是学生。",
+            "pinyin": "wǒ men dōu shì xué sheng。",
+            "vi": "Chúng tôi đều là học sinh.",
+            "audio": "/audio/hsk1/hsk1-020-ex.mp3"
+          }
+        }
+      ]
+    },
+    {
+      "lesson": 2,
+      "title": "Bài 2",
+      "words": [
+        {
+          "id": "hsk1-021",
+          "hanzi": "读",
+          "pinyin": "dú",
+          "hanViet": "Độc",
+          "meaning": "đọc",
+          "audio": "/audio/hsk1/hsk1-021-word.mp3",
+          "example": {
+            "zh": "这本书值得一读",
+            "pinyin": "zhè běn shū zhí de yī dú",
+            "vi": "Cuốn sách này đáng đọc",
+            "audio": "/audio/hsk1/hsk1-021-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-022",
+          "hanzi": "对不起",
+          "pinyin": "duì bu qǐ",
+          "hanViet": "Đối Bất Khởi",
+          "meaning": "xin lỗi",
+          "audio": "/audio/hsk1/hsk1-022-word.mp3",
+          "example": {
+            "zh": "对不起，我不知道。",
+            "pinyin": "duì bu qǐ， wǒ bù zhī dào。",
+            "vi": "Xin lỗi, tôi không biết.",
+            "audio": "/audio/hsk1/hsk1-022-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-023",
+          "hanzi": "多",
+          "pinyin": "duō",
+          "hanViet": "Đa",
+          "meaning": "nhiều",
+          "audio": "/audio/hsk1/hsk1-023-word.mp3",
+          "example": {
+            "zh": "这里人很多。",
+            "pinyin": "zhè lǐ rén hěn duō。",
+            "vi": "Ở đây có rất nhiều người.",
+            "audio": "/audio/hsk1/hsk1-023-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-024",
+          "hanzi": "多少",
+          "pinyin": "duō shao",
+          "hanViet": "Đa Thiểu",
+          "meaning": "bao nhiêu",
+          "audio": "/audio/hsk1/hsk1-024-word.mp3",
+          "example": {
+            "zh": "这个多少钱？",
+            "pinyin": "zhè ge duō shao qián？",
+            "vi": "Cái này bao nhiêu tiền?",
+            "audio": "/audio/hsk1/hsk1-024-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-025",
+          "hanzi": "儿子",
+          "pinyin": "ér zi",
+          "hanViet": "Nhi Tử",
+          "meaning": "con trai",
+          "audio": "/audio/hsk1/hsk1-025-word.mp3",
+          "example": {
+            "zh": "这是我的儿子。",
+            "pinyin": "zhè shì wǒ de ér zi。",
+            "vi": "Đây là con trai của tôi.",
+            "audio": "/audio/hsk1/hsk1-025-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-026",
+          "hanzi": "二",
+          "pinyin": "èr",
+          "hanViet": "Nhị",
+          "meaning": "2",
+          "audio": "/audio/hsk1/hsk1-026-word.mp3",
+          "example": {
+            "zh": "我有二本书。",
+            "pinyin": "wǒ yǒu èr běn shū。",
+            "vi": "Tôi có hai cuốn sách.",
+            "audio": "/audio/hsk1/hsk1-026-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-027",
+          "hanzi": "飞机",
+          "pinyin": "fēi jī",
+          "hanViet": "Phi Cơ",
+          "meaning": "máy bay",
+          "audio": "/audio/hsk1/hsk1-027-word.mp3",
+          "example": {
+            "zh": "他第一次坐飞机。",
+            "pinyin": "tā dì yī cì zuò fēi jī。",
+            "vi": "Anh ấy lần đầu đi máy bay.",
+            "audio": "/audio/hsk1/hsk1-027-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-028",
+          "hanzi": "分钟",
+          "pinyin": "fēn zhōng",
+          "hanViet": "phân chung",
+          "meaning": "phút",
+          "audio": "/audio/hsk1/hsk1-028-word.mp3",
+          "example": {
+            "zh": "还有十分钟上课。",
+            "pinyin": "Hái yǒu shí fēnzhōng shàngkè.",
+            "vi": "Còn 10 phút nữa vào học.",
+            "audio": "/audio/hsk1/hsk1-028-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-029",
+          "hanzi": "高兴",
+          "pinyin": "gāo xìng",
+          "hanViet": "Cao Hứng",
+          "meaning": "cao hứng; vui vẻ",
+          "audio": "/audio/hsk1/hsk1-029-word.mp3",
+          "example": {
+            "zh": "我今天很高兴。",
+            "pinyin": "wǒ jīn tiān hěn gāo xìng。",
+            "vi": "Hôm nay tôi rất vui.",
+            "audio": "/audio/hsk1/hsk1-029-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-030",
+          "hanzi": "个",
+          "pinyin": "gè",
+          "hanViet": "Cá",
+          "meaning": "(danh từ đơn vị) cái; con (người, vật đơn lẻ)",
+          "audio": "/audio/hsk1/hsk1-030-word.mp3",
+          "example": {
+            "zh": "我有两个朋友。",
+            "pinyin": "wǒ yǒu liǎng gè péng you。",
+            "vi": "Tôi có hai người bạn.",
+            "audio": "/audio/hsk1/hsk1-030-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-031",
+          "hanzi": "工作",
+          "pinyin": "gōng zuò",
+          "hanViet": "Công Tác",
+          "meaning": "(động từ, danh từ) công tác; công việc",
+          "audio": "/audio/hsk1/hsk1-031-word.mp3",
+          "example": {
+            "zh": "我为你工作。",
+            "pinyin": "wǒ wéi nǐ gōng zuò。",
+            "vi": "Tôi làm việc cho bạn.",
+            "audio": "/audio/hsk1/hsk1-031-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-032",
+          "hanzi": "狗",
+          "pinyin": "gǒu",
+          "hanViet": "cẩu",
+          "meaning": "chó",
+          "audio": "/audio/hsk1/hsk1-032-word.mp3",
+          "example": {
+            "zh": "我喜欢狗。",
+            "pinyin": "Wǒ xǐhuan gǒu.",
+            "vi": "Tôi thích chó.",
+            "audio": "/audio/hsk1/hsk1-032-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-033",
+          "hanzi": "汉语",
+          "pinyin": "hàn yǔ",
+          "hanViet": "Hán Ngữ",
+          "meaning": "Hán ngữ; tiếng Trung",
+          "audio": "/audio/hsk1/hsk1-033-word.mp3",
+          "example": {
+            "zh": "我学习汉语。",
+            "pinyin": "wǒ xué xí hàn yǔ。",
+            "vi": "Tôi học tiếng Trung.",
+            "audio": "/audio/hsk1/hsk1-033-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-034",
+          "hanzi": "好",
+          "pinyin": "hǎo",
+          "hanViet": "Hảo",
+          "meaning": "tốt; được",
+          "audio": "/audio/hsk1/hsk1-034-word.mp3",
+          "example": {
+            "zh": "这个很好。",
+            "pinyin": "zhè ge hěn hǎo。",
+            "vi": "Cái này rất tốt.",
+            "audio": "/audio/hsk1/hsk1-034-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-035",
+          "hanzi": "喝",
+          "pinyin": "hē",
+          "hanViet": "Hát",
+          "meaning": "uống",
+          "audio": "/audio/hsk1/hsk1-035-word.mp3",
+          "example": {
+            "zh": "我想喝。",
+            "pinyin": "wǒ xiǎng hē。",
+            "vi": "Tôi muốn uống.",
+            "audio": "/audio/hsk1/hsk1-035-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-036",
+          "hanzi": "和",
+          "pinyin": "hé",
+          "hanViet": "Hoà",
+          "meaning": "và",
+          "audio": "/audio/hsk1/hsk1-036-word.mp3",
+          "example": {
+            "zh": "我和他是同学。",
+            "pinyin": "wǒ hé tā shì tóng xué。",
+            "vi": "Tôi và anh ấy là bạn cùng lớp.",
+            "audio": "/audio/hsk1/hsk1-036-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-037",
+          "hanzi": "很",
+          "pinyin": "hěn",
+          "hanViet": "Ngận",
+          "meaning": "rất",
+          "audio": "/audio/hsk1/hsk1-037-word.mp3",
+          "example": {
+            "zh": "今天很热。",
+            "pinyin": "jīn tiān hěn rè。",
+            "vi": "Hôm nay rất nóng.",
+            "audio": "/audio/hsk1/hsk1-037-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-038",
+          "hanzi": "回",
+          "pinyin": "huí",
+          "hanViet": "Hồi",
+          "meaning": "trở về; quay lại",
+          "audio": "/audio/hsk1/hsk1-038-word.mp3",
+          "example": {
+            "zh": "我想回。",
+            "pinyin": "wǒ xiǎng huí。",
+            "vi": "Tôi muốn trở về.",
+            "audio": "/audio/hsk1/hsk1-038-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-039",
+          "hanzi": "会",
+          "pinyin": "huì",
+          "hanViet": "Hội",
+          "meaning": "biết; thông hiểu",
+          "audio": "/audio/hsk1/hsk1-039-word.mp3",
+          "example": {
+            "zh": "我会说汉语。",
+            "pinyin": "wǒ huì shuō hàn yǔ。",
+            "vi": "Tôi biết nói tiếng Trung.",
+            "audio": "/audio/hsk1/hsk1-039-ex.mp3"
+          }
+        },
+        {
+          "id": "hsk1-040",
+          "hanzi": "几",
+          "pinyin": "jǐ",
+          "hanViet": "Kỷ",
+          "meaning": "mấy; bao nhiêu",
+          "audio": "/audio/hsk1/hsk1-040-word.mp3",
+          "example": {
+            "zh": "我有几本书。",
+            "pinyin": "wǒ yǒu jǐ běn shū。",
+            "vi": "Tôi có mấy cuốn sách.",
+            "audio": "/audio/hsk1/hsk1-040-ex.mp3"
+          }
+        }
+      ]
+    }
+  ]
+}
